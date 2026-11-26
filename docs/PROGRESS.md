@@ -8,3 +8,13 @@
 - [x] Every route from HANDOFF §2 exists and is reachable from the header: /, /projects, /projects/:slug, /education, /events, /events/:slug, /cv, /contact, /links, 404
 - [x] Fix all 7 lint warnings (0 errors, 0 warnings)
 - [x] npm run build + npm run lint clean, commit "phase-1: setup and audit"
+
+# Phase 2
+
+- [x] ThemeProvider + no-flash script + ThemeToggle (View Transitions wipe)
+- [x] Brand components: Logo, CornerFrame
+- [x] UI components: Button, Chip, NumberMarker, StatusPill, Card, BrowserFrame, Field, Textarea, IconTile, Placeholder, SectionHeading, Reveal
+- [x] /styleguide route (light + dark side by side)
+- [x] Contrast check ≥ 4.5:1 both themes
+- [x] Existing pages refactored to use the new components (no duplicated one-off styles)
+- [x] Build + lint clean (0 warnings), commit

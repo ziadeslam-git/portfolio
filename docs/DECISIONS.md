@@ -1,5 +1,28 @@
 # Decisions
 
+## Phase 2 contrast checks
+
+Ratios below use WCAG relative luminance (normal text target 4.5:1). The primary button uses the theme brand token; its hover uses purple-600 because purple-400 with white is below 4.5:1. The error message uses error-text in light and red-soft in dark, both existing tokens. Disabled buttons use fg-2 on line rather than opacity, to retain contrast.
+
+| Text / background | Light | Dark | Minimum |
+| --- | ---: | ---: | ---: |
+| fg / bg | 17.23 | 17.23 | 4.5 |
+| fg / surface | 19.26 | 16.22 | 4.5 |
+| fg-2 / bg | 6.67 | 9.29 | 4.5 |
+| fg-2 / surface | 7.46 | 8.75 | 4.5 |
+| brand-text / bg | 5.80 | 6.84 | 4.5 |
+| brand-text / surface | 6.49 | 6.44 | 4.5 |
+| chip-fg / chip-bg | 10.02 | 11.61 | 4.5 |
+| purple-900 / purple-200 | 9.63 | 9.63 | 4.5 |
+| white / purple-600 | 8.42 | 8.42 | 4.5 |
+| white / brand (primary) | 6.49 | 5.17 | 4.5 |
+| white / ink | 19.26 | 19.26 | 4.5 |
+| purple-300 / ink | 6.84 | 6.84 | 4.5 |
+| field error / surface | 6.57 | 7.99 | 4.5 |
+| disabled fg-2 / line | 5.74 | 6.92 | 4.5 |
+
+Color swatches and the status dot are non-text indicators; the status has a textual label. Custom `dotColor` values do not carry meaning by themselves.
+
 - The owner has replaced the earlier inferred Phase 1 with the explicit setup-and-audit checklist. The previous phase commit is retained as history; it does not satisfy the new checklist.
 - The owner confirmed education, events, CV, contact and links are intentionally basic scaffolds until Phase 7. Legacy source remains in `legacy/` for content verification.
 - Requested LinkedIn URL takes precedence over the older longer URL in the existing page. Existing legacy files are retained until their real content has been migrated and verified.

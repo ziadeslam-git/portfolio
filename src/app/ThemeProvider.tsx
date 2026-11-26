@@ -20,7 +20,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     const media = window.matchMedia("(prefers-color-scheme: dark)");
     const sync = () => {
-      try { if (localStorage.getItem("portfolio-theme")) return; } catch { /* Use system preference. */ }
+      try { const saved = localStorage.getItem("portfolio-theme"); if (saved === "light" || saved === "dark") return; } catch { /* Use system preference. */ }
       updateTheme(media.matches ? "dark" : "light");
     };
     media.addEventListener("change", sync);

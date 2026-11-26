@@ -7,6 +7,7 @@ import Index from "@/pages/Home";
 import { ProjectDetail, ProjectsPage } from "@/pages/ProjectPages";
 import { PhasePage } from "@/pages/PhasePages";
 import Header from "@/components/layout/Header";
+import Styleguide from "@/pages/Styleguide";
 
 const queryClient = new QueryClient();
 
@@ -30,6 +31,7 @@ const App = () => (
           <Route path="/cv" element={<PhasePage kind="cv" />} />
           <Route path="/contact" element={<PhasePage kind="contact" />} />
           <Route path="/links" element={<PhasePage kind="links" />} />
+          <Route path="/styleguide" element={<Styleguide />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<PhasePage kind="not-found" />} />
         </Routes>
