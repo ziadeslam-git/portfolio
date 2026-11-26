@@ -33,3 +33,18 @@
 - [x] Home: CTA band
 - [x] Responsive check 390 / 768 / 1280 / 1440, light + dark
 - [x] Build + lint clean, commit
+
+# Phase 4
+
+- [x] Data: projects.ts has tier, number, year, type, domain, cover (light/dark), stack for every project
+- [x] ProjectCover component (themed image + Placeholder fallback)
+- [x] /projects hero + counter + Index/Grid toggle (persisted)
+- [x] Featured showcase (pinned horizontal scroll, desktop) + vertical fallback
+- [x] Index view with cursor-following preview (desktop) + keyboard behavior
+- [x] Index view mobile/touch (rows expand inline)
+- [x] Grid view
+- [x] Conditional filters (> 8 projects only)
+- [x] Home "Selected projects" reuses ProjectRow + preview
+- [x] Reduced motion fallbacks for everything
+- [x] Responsive 390 / 768 / 1280 / 1440, light + dark
+- [x] Build + lint clean, commit

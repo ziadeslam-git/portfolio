@@ -4,7 +4,8 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "@/pages/Home";
-import { ProjectDetail, ProjectsPage } from "@/pages/ProjectPages";
+import { ProjectDetail } from "@/pages/ProjectPages";
+import ProjectsIndex from "@/pages/ProjectsIndex";
 import { PhasePage } from "@/pages/PhasePages";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -24,7 +25,7 @@ const App = () => (
         <Header />
         <Routes>
           <Route path="/" element={<Index />} />
-          <Route path="/projects" element={<ProjectsPage />} />
+          <Route path="/projects" element={<ProjectsIndex />} />
           <Route path="/projects/:slug" element={<ProjectDetail />} />
           <Route path="/education" element={<PhasePage kind="education" />} />
           <Route path="/events" element={<PhasePage kind="events" />} />
