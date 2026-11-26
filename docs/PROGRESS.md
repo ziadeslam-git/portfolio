@@ -1,7 +1,10 @@
-# Phase 1: Homepage and design foundation
+# Phase 1
 
-- [x] Audit homepage against the handoff and preserve existing content.
-- [x] Complete theme, navigation, homepage sections, and responsive styling.
-- [x] Complete the logo reveal and reduced-motion behavior.
-- [x] Verify the homepage in a browser and address issues found.
-- [x] Run build and lint, resolve errors, and commit the phase.
+- [x] Audit repo → /docs/MIGRATION.md (table: item | keep | migrate | remove | reason) covering every page, component, route, content file, image, dependency
+- [x] Folder structure from design-handoff/HANDOFF.md §1 (move existing files into it; NewHome.tsx → src/pages/Home.tsx)
+- [x] tokens.css in src/styles, tailwind.config uses design-handoff/tokens/tailwind.config.ts, 4 fonts loaded
+- [x] design-handoff/assets copied to public/brand and public/images
+- [x] All real content extracted into typed src/content/ files: profile.ts, projects.ts (Project interface from HANDOFF §7), skills.ts, education.ts, events.ts, links.ts, testimonials.ts — no content hard-coded inside page components
+- [x] Every route from HANDOFF §2 exists and is reachable from the header: /, /projects, /projects/:slug, /education, /events, /events/:slug, /cv, /contact, /links, 404
+- [x] Fix all 7 lint warnings (0 errors, 0 warnings)
+- [x] npm run build + npm run lint clean, commit "phase-1: setup and audit"

@@ -4,3 +4,4 @@
 .project-tile-image{padding:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .project-tile-body{padding:22px 0 32px}
 .project-tile-body .chips span{background:transparent;border:1px solid var(--line);color:var(--fg-2);border-radius:4px}
+.project-detail{padding-top:112px}

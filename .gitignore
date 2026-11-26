@@ -10,6 +10,11 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+.playwright-cli/
+/portfolio-preview.png
+/portfolio-full.png
+/projects-preview.png
+/phase1-home.png
 *.local
 
 # Editor directories and files

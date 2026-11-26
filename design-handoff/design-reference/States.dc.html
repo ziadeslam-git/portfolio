@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Interaction states</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:#5B3BE8}a:hover{color:#0E0E12}</style>
+</helmet>
+<div style="width:1440px;height:1300px;box-sizing:border-box;overflow:hidden;background:#F2F2F4;color:#0E0E12;font-family:'Inter Tight',sans-serif">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="z1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2E1690"/><stop offset="1" stop-color="#8B7CF6"/></linearGradient><linearGradient id="z2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8B7CF6"/><stop offset="1" stop-color="#ECE9FE"/></linearGradient></defs></svg>
+<div style="padding:56px 64px;display:flex;flex-direction:column;gap:32px">
+<h1 style="margin:0;font-size:72px;line-height:0.9;font-weight:800;letter-spacing:-0.045em">Interaction <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#5B3BE8">states.</span></h1>
+<div style="display:flex;gap:24px;flex-wrap:wrap">
+<div style="flex:1 1 700px;display:flex;flex-direction:column;gap:24px">
+<div style="background:#FFF;border:1px solid #E2E1E8;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:18px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:#5B3BE8">NAVIGATION</span><div style="display:flex;gap:28px;flex-wrap:wrap"><div style="display:flex;flex-direction:column;gap:8px;align-items:center"><span style="padding:10px 18px;border-radius:999px;font-weight:500;font-size:15px;color:#55545E">Projects</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#55545E">default</span></div><div style="display:flex;flex-direction:column;gap:8px;align-items:center"><span style="padding:10px 18px;border-radius:999px;font-weight:500;font-size:15px;background:#F2F2F4;color:#0E0E12">Projects</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#55545E">hover</span></div><div style="display:flex;flex-direction:column;gap:8px;align-items:center"><span style="padding:10px 18px;border-radius:999px;font-weight:500;font-size:15px;color:#0E0E12;outline:3px solid #9C8BF8;outline-offset:2px">Projects</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#55545E">focus</span></div><div style="display:flex;flex-direction:column;gap:8px;align-items:center"><span style="padding:10px 18px;border-radius:999px;font-weight:600;font-size:15px;background:#5B3BE8;color:#FFF">Projects</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#55545E">active page</span></div></div>
+<div style="display:flex;flex-direction:column;gap:8px"><div style="height:64px;border-radius:18px;background:rgba(255,255,255,.55);border:1px solid #E2E1E8;display:flex;align-items:center;padding:0 18px;gap:12px;position:relative;overflow:hidden"><img src="../assets/ziad-portrait.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(20px);opacity:.35"><span style="position:relative;display:flex"><svg viewBox="0 0 56 56" width="26" height="26" style="" aria-hidden="true"><g transform="rotate(-90 28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><path d="M11 46V16a8 8 0 0 1 14.2-5L38 31" stroke="url(#z1)"/><path d="M44 8v30a8 8 0 0 1-14.2 5L17 23" stroke="url(#z2)" opacity="0.92"/></g></svg></span><span style="position:relative;font-size:14px;font-weight:600">Header after 80px scroll → glass + blur 18px + hairline border</span></div></div></div>
+<div style="background:#FFF;border:1px solid #E2E1E8;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:18px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:#5B3BE8">THEME SWITCH</span><div style="display:flex;gap:24px;align-items:center;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:8px;align-items:center"><span style="width:96px;height:48px;border-radius:999px;background:#E4E0FC;padding:4px;box-sizing:border-box;display:flex"><span style="width:40px;height:40px;border-radius:50%;background:#FFF;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5B3BE8" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg></span></span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#55545E">light</span></div>
+<span style="font-size:22px;color:#9C8BF8">→</span>
+<div style="display:flex;flex-direction:column;gap:8px;align-items:center"><span style="width:96px;height:48px;border-radius:999px;background:#16151C;padding:4px;box-sizing:border-box;display:flex;justify-content:flex-end"><span style="width:40px;height:40px;border-radius:50%;background:#6E4FF2;display:flex;align-items:center;justify-content:center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFF" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/></svg></span></span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#55545E">dark</span></div>
+<span style="font-size:14px;color:#55545E;max-width:420px;line-height:1.5">Theme switches with a 400ms circular wipe from the button (View Transitions API). Choice saved in localStorage; first visit follows the system setting.</span></div></div>
+<div style="background:#FFF;border:1px solid #E2E1E8;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:#5B3BE8">CONTACT FORM FLOW</span>
+<div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;font-weight:600"><span style="padding:10px 14px;border-radius:12px;background:#F2F2F4">Idle</span><span style="color:#9C8BF8">→</span><span style="padding:10px 14px;border-radius:12px;background:#FFF6F7;color:#B0263F">Invalid → inline errors</span><span style="color:#9C8BF8">→</span><span style="padding:10px 14px;border-radius:12px;background:#E4E0FC;color:#2E1690">Sending… (button locked)</span><span style="color:#9C8BF8">→</span><span style="padding:10px 14px;border-radius:12px;background:#5B3BE8;color:#FFF">API 200 → Success</span><span style="color:#9C8BF8">→</span><span style="padding:10px 14px;border-radius:12px;background:#FFE5E5;color:#B30000">API error → retry, text kept</span></div>
+<span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#55545E">POST /api/contact (ASP.NET Core minimal API) → Turnstile verify → rate-limit 5/h/IP → Resend/SMTP · secrets in server env only</span></div>
+</div>
+<div style="flex:0 0 auto;display:flex;flex-direction:column;gap:10px;align-items:center"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:700;color:#5B3BE8">MOBILE MENU</span><div style="width:300px;height:520px;border-radius:32px;border:1px solid #E2E1E8;overflow:hidden;position:relative;background:#0E0E12">
+<img src="../assets/ziad-portrait.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;filter:blur(14px) brightness(.5);transform:scale(1.1)">
+<div style="position:absolute;inset:0;padding:18px;display:flex;flex-direction:column;gap:6px;color:#F2F2F4">
+<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px"><svg viewBox="0 0 56 56" width="26" height="26" style="" aria-hidden="true"><g transform="rotate(-90 28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><path d="M11 46V16a8 8 0 0 1 14.2-5L38 31" stroke="url(#z1)"/><path d="M44 8v30a8 8 0 0 1-14.2 5L17 23" stroke="url(#z2)" opacity="0.92"/></g></svg><span style="width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;font-size:18px">✕</span></div>
+<span style="font-size:34px;font-weight:800;letter-spacing:-0.03em;padding:4px 0;color:#9C8BF8">Home</span><span style="font-size:34px;font-weight:800;letter-spacing:-0.03em;padding:4px 0;">Projects</span><span style="font-size:34px;font-weight:800;letter-spacing:-0.03em;padding:4px 0;">Education</span><span style="font-size:34px;font-weight:800;letter-spacing:-0.03em;padding:4px 0;">Events</span><span style="font-size:34px;font-weight:800;letter-spacing:-0.03em;padding:4px 0;">CV</span><span style="font-size:34px;font-weight:800;letter-spacing:-0.03em;padding:4px 0;">Contact</span>
+<span style="margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:11px;color:#B4B3BE">full-screen glass menu · items stagger 40ms</span></div></div></div>
+</div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1300}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

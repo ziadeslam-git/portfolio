@@ -1,0 +1,198 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-22T14:02:41Z"
+ },
+ "title": "Ziad ELkholy \u2014 Brand System & Portfolio",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 2280,
+   "title": "01 \u00b7 Design System \u2014 Foundations"
+  },
+  "Social-Post.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1080,
+   "h": 1350,
+   "title": "02 \u00b7 Social post template (1080\u00d71350)"
+  },
+  "Sitemap.dc.html": {
+   "x": 2680,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "03 \u00b7 Sitemap & navigation"
+  },
+  "Intro-Storyboard.dc.html": {
+   "x": 0,
+   "y": 2640,
+   "w": 1800,
+   "h": 760,
+   "title": "04 \u00b7 Logo \u2192 Portrait intro storyboard"
+  },
+  "Home.dc.html": {
+   "x": 0,
+   "y": 3760,
+   "w": 1440,
+   "h": 3200,
+   "title": "05 \u00b7 Home / About (dark + light toggle)",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Home-Mobile.dc.html": {
+   "x": 1520,
+   "y": 3760,
+   "w": 390,
+   "h": 1900,
+   "title": "06 \u00b7 Home \u2014 mobile"
+  },
+  "Projects.dc.html": {
+   "x": 1990,
+   "y": 3760,
+   "w": 1440,
+   "h": 2100,
+   "title": "07 \u00b7 Projects",
+   "expand": "fill"
+  },
+  "CaseStudy.dc.html": {
+   "x": 3510,
+   "y": 3760,
+   "w": 1440,
+   "h": 2700,
+   "title": "08 \u00b7 Case study template",
+   "expand": "fill"
+  },
+  "Contact.dc.html": {
+   "x": 5030,
+   "y": 3760,
+   "w": 1440,
+   "h": 1150,
+   "title": "09 \u00b7 Contact + form states",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Education.dc.html": {
+   "x": 0,
+   "y": 7300,
+   "w": 1440,
+   "h": 2100,
+   "title": "10 \u00b7 Education & Certifications",
+   "expand": "fill"
+  },
+  "Events.dc.html": {
+   "x": 1520,
+   "y": 7300,
+   "w": 1440,
+   "h": 2200,
+   "title": "11 \u00b7 Events + gallery",
+   "expand": "fill"
+  },
+  "CV.dc.html": {
+   "x": 3040,
+   "y": 7300,
+   "w": 1440,
+   "h": 1900,
+   "title": "12 \u00b7 CV (read + download)",
+   "expand": "fill"
+  },
+  "Links.dc.html": {
+   "x": 4560,
+   "y": 7300,
+   "w": 1440,
+   "h": 1250,
+   "title": "13 \u00b7 Social / link hub",
+   "expand": "fill"
+  },
+  "Motion.dc.html": {
+   "x": 0,
+   "y": 9900,
+   "w": 1800,
+   "h": 1700,
+   "title": "14 \u00b7 Intro motion spec (frames + timeline)"
+  },
+  "States.dc.html": {
+   "x": 1880,
+   "y": 9900,
+   "w": 1440,
+   "h": 1300,
+   "title": "15 \u00b7 Interaction states"
+  },
+  "Mobile-Pages.dc.html": {
+   "x": 3400,
+   "y": 9900,
+   "w": 1460,
+   "h": 1060,
+   "title": "16 \u00b7 Mobile key pages"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Social-Post.dc.html",
+  "Sitemap.dc.html",
+  "Intro-Storyboard.dc.html",
+  "Home.dc.html",
+  "Home-Mobile.dc.html",
+  "Projects.dc.html",
+  "CaseStudy.dc.html",
+  "Contact.dc.html",
+  "Education.dc.html",
+  "Events.dc.html",
+  "CV.dc.html",
+  "Links.dc.html",
+  "Motion.dc.html",
+  "States.dc.html",
+  "Mobile-Pages.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -300,
+   "text": "Brand system \u2014 foundations, templates, structure",
+   "kind": "title1",
+   "maxW": 4120,
+   "w": 240
+  },
+  "t2": {
+   "x": 0,
+   "y": 2340,
+   "text": "Signature motion",
+   "kind": "title1",
+   "maxW": 1800,
+   "w": 240
+  },
+  "t3": {
+   "x": 0,
+   "y": 3460,
+   "text": "Website pages",
+   "kind": "title1",
+   "maxW": 6470,
+   "w": 240
+  },
+  "t4": {
+   "x": 0,
+   "y": 7020,
+   "text": "More pages",
+   "kind": "title1",
+   "maxW": 6000,
+   "w": 240
+  },
+  "t5": {
+   "x": 0,
+   "y": 9620,
+   "text": "Motion & interaction",
+   "kind": "title1",
+   "maxW": 4860,
+   "w": 240
+  }
+ },
+ "designSystems": [],
+ "attachments": {}
+}

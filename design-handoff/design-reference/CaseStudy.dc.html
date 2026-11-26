@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Case study template — AlAsma Admin</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0}a{color:#9C8BF8}a:hover{color:#C6BEF9}</style>
+</helmet>
+<div style="background:#0E0E12;color:#F2F2F4;font-family:'Inter Tight',sans-serif;min-height:100vh">
+<div style="max-width:1280px;margin:0 auto;padding:24px 32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center">
+<a href="Projects.dc.html" style="font-weight:600;font-size:15px;text-decoration:none">← All projects</a>
+<span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#A9A8B4">projects / alasma-admin</span>
+</div>
+
+<section style="max-width:1280px;margin:0 auto;padding:40px 32px 56px;display:flex;flex-direction:column;gap:24px">
+<div style="display:flex;gap:8px;flex-wrap:wrap"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;padding:8px 14px;border-radius:999px;border:1px solid #2A2933">Business system</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;padding:8px 14px;border-radius:999px;border:1px solid #2A2933">[Year]</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;padding:8px 14px;border-radius:999px;background:#330808;color:#FF8A8A">[Client / Team / Personal]</span></div>
+<h1 style="margin:0;font-size:clamp(56px,8vw,120px);line-height:0.9;font-weight:800;letter-spacing:-0.05em">AlAsma<br><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#9C8BF8;letter-spacing:-0.02em">Admin.</span></h1>
+<p style="margin:0;font-size:24px;line-height:1.4;color:#B4B3BE;max-width:760px">One system to run a publishing house's sales — <b style="color:#F2F2F4">from book catalog to daily reports.</b></p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a href="#" style="height:52px;padding:0 26px;border-radius:999px;background:#6E4FF2;color:#FFFFFF;text-decoration:none;font-weight:600;display:flex;align-items:center">Live project ↗</a><a href="#" style="height:52px;padding:0 26px;border-radius:999px;border:1.5px solid #F2F2F4;color:#F2F2F4;text-decoration:none;font-weight:600;display:flex;align-items:center">Source code</a></div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:0 32px 72px">
+<div style="border-radius:24px;overflow:hidden;border:1px solid #2A2933">
+<div style="height:36px;display:flex;align-items:center;gap:7px;padding:0 16px;background:#16151C"><span style="width:10px;height:10px;border-radius:50%;background:#3A3846"></span><span style="width:10px;height:10px;border-radius:50%;background:#3A3846"></span><span style="width:10px;height:10px;border-radius:50%;background:#3A3846"></span></div>
+<div style="aspect-ratio:16/8;background:repeating-linear-gradient(135deg,#1A1922 0 14px,#1F1D28 14px 28px);display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:14px;color:#A9A8B4">[ primary screenshot — uncropped, no overlay ]</div>
+</div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:0 32px 80px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
+<div style="background:#16151C;border:1px solid #2A2933;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9C8BF8;font-weight:700">ROLE</span><b style="font-size:19px">[Backend developer · PM]</b><span style="font-size:14px;color:#B4B3BE">[What Ziad owned]</span></div>
+<div style="background:#16151C;border:1px solid #2A2933;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9C8BF8;font-weight:700">TIMELINE</span><b style="font-size:19px">[Start → Ship]</b><span style="font-size:14px;color:#B4B3BE">[Duration]</span></div>
+<div style="background:#16151C;border:1px solid #2A2933;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9C8BF8;font-weight:700">STACK</span><div style="display:flex;flex-wrap:wrap;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;padding:6px 10px;border-radius:8px;background:#2A2148;color:#E4E0FC">ASP.NET Core</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;padding:6px 10px;border-radius:8px;background:#2A2148;color:#E4E0FC">EF Core</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;padding:6px 10px;border-radius:8px;background:#2A2148;color:#E4E0FC">SQL Server</span></div></div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:0 32px 80px;display:flex;flex-direction:column">
+<sc-for list="{{story}}" as="s" hint-placeholder-count="4">
+<div style="display:flex;flex-wrap:wrap;gap:32px;padding:40px 0;border-top:1px dashed #2E2C3A">
+<div style="flex:0 0 300px;display:flex;gap:16px;align-items:baseline"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-size:56px;color:#9C8BF8;line-height:1">{{s.n}}</span><b style="font-size:26px;letter-spacing:-0.02em">{{s.title}}</b></div>
+<p style="flex:1 1 480px;margin:0;font-size:18px;line-height:1.6;color:#B4B3BE">{{s.body}}</p>
+</div>
+</sc-for>
+</section>
+
+<section style="background:#F2F2F4;color:#0E0E12">
+<div style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:28px">
+<h2 style="margin:0;font-size:48px;font-weight:800;letter-spacing:-0.04em">Under the <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#5B3BE8">hood.</span></h2>
+<div style="display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 520px;background:#0E0E12;border-radius:24px;padding:24px;min-width:0">
+<span style="font-family:'JetBrains Mono',monospace;font-size:13px;background:#201E29;color:#F2F2F4;padding:7px 12px;border-radius:9px">Architecture</span>
+<div style="display:flex;flex-direction:column;gap:8px;margin-top:20px">
+<div style="background:#F2F2F4;border-radius:12px;padding:14px 18px;font-family:'JetBrains Mono',monospace;font-size:15px;display:flex;justify-content:space-between"><b>API</b><span style="color:#55545E">Controllers · DTOs · Auth</span></div>
+<div style="background:#E4E0FC;border-radius:12px;padding:14px 18px;font-family:'JetBrains Mono',monospace;font-size:15px;display:flex;justify-content:space-between;color:#1C0E5A"><b>Application</b><span>Services · Validation</span></div>
+<div style="background:#C6BEF9;border-radius:12px;padding:14px 18px;font-family:'JetBrains Mono',monospace;font-size:15px;display:flex;justify-content:space-between;color:#1C0E5A"><b>Domain</b><span>Entities · Rules</span></div>
+<div style="background:#5B3BE8;border-radius:12px;padding:14px 18px;font-family:'JetBrains Mono',monospace;font-size:15px;display:flex;justify-content:space-between;color:#FFFFFF"><b>Infrastructure</b><span>EF Core · SQL Server</span></div>
+</div>
+<span style="display:block;margin-top:14px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#A9A8B4">[Replace with the real layers]</span>
+</div>
+<div style="flex:1 1 380px;display:flex;flex-direction:column;gap:12px">
+<div style="background:#FFFFFF;border:1px solid #E2E1E8;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5B3BE8;font-weight:700">DECISION 01</span><b style="font-size:18px">[e.g. Transactions around order + stock]</b><span style="font-size:15px;color:#55545E;line-height:1.5">[Why, and what it prevents]</span></div>
+<div style="background:#FFFFFF;border:1px solid #E2E1E8;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5B3BE8;font-weight:700">DECISION 02</span><b style="font-size:18px">[e.g. Projection + AsNoTracking for reports]</b><span style="font-size:15px;color:#55545E;line-height:1.5">[Why]</span></div>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px">
+<figure style="margin:0;display:flex;flex-direction:column;gap:10px"><div style="aspect-ratio:16/10;border-radius:18px;border:1px solid #E2E1E8;background:repeating-linear-gradient(135deg,#E9E7F0 0 12px,#EFEDF5 12px 24px)"></div><figcaption style="font-size:14px;color:#55545E"><b style="color:#0E0E12">01</b> · [Screenshot caption]</figcaption></figure>
+<figure style="margin:0;display:flex;flex-direction:column;gap:10px"><div style="aspect-ratio:16/10;border-radius:18px;border:1px solid #E2E1E8;background:repeating-linear-gradient(135deg,#E9E7F0 0 12px,#EFEDF5 12px 24px)"></div><figcaption style="font-size:14px;color:#55545E"><b style="color:#0E0E12">02</b> · [Screenshot caption]</figcaption></figure>
+<figure style="margin:0;display:flex;flex-direction:column;gap:10px"><div style="aspect-ratio:16/10;border-radius:18px;border:1px solid #E2E1E8;background:repeating-linear-gradient(135deg,#E9E7F0 0 12px,#EFEDF5 12px 24px)"></div><figcaption style="font-size:14px;color:#55545E"><b style="color:#0E0E12">03</b> · [Screenshot caption]</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:80px 32px;display:flex;flex-wrap:wrap;gap:20px">
+<div style="flex:1 1 560px;border:1.5px dashed #3A3846;border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:14px">
+<span style="font-family:'Instrument Serif',serif;font-size:72px;line-height:0.5;color:#7C5CF5">“</span>
+<p style="margin:0;font-size:22px;line-height:1.45;color:#B4B3BE">[Real testimonial from the client or supervisor — this block is hidden if none exists.]</p>
+<span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#A9A8B4">— [Name] · [Role, relationship]</span>
+</div>
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:12px">
+<span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#9C8BF8;font-weight:700">RELATED</span>
+<a href="CaseStudy.dc.html" style="text-decoration:none;color:#F2F2F4;background:#16151C;border:1px solid #2A2933;border-radius:18px;padding:20px;display:flex;justify-content:space-between;align-items:center"><b style="font-size:18px">Smart Store</b><span style="color:#9C8BF8">→</span></a>
+<a href="CaseStudy.dc.html" style="text-decoration:none;color:#F2F2F4;background:#16151C;border:1px solid #2A2933;border-radius:18px;padding:20px;display:flex;justify-content:space-between;align-items:center"><b style="font-size:18px">Bank Management System</b><span style="color:#9C8BF8">→</span></a>
+<a href="Contact.dc.html" style="text-decoration:none;color:#FFFFFF;background:#6E4FF2;border-radius:18px;padding:20px;display:flex;justify-content:space-between;align-items:center"><b style="font-size:18px">Need something similar?</b><span>→</span></a>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2700}}'>
+class Component extends DCLogic {
+renderVals() {
+return { story: [
+{ n:'01', title:'The problem', body:'[Business need in plain words — what was slow, manual or error-prone before.]' },
+{ n:'02', title:'The solution', body:'[The idea of the system and how it addresses the need.]' },
+{ n:'03', title:'Key features', body:'[Books catalog · orders and invoices · inventory · reports — confirm the real list and workflows.]' },
+{ n:'04', title:'Who it helps', body:'[How staff / managers benefit day to day. No invented metrics.]' }
+]};
+}
+}
+</script>
+</body>
+</html>

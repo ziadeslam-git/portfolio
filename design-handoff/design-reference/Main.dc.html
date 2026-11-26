@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ziad Design System — Foundations</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=IBM+Plex+Sans+Arabic:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#5B3BE8}a:hover{color:#3A1B9E}
+</style>
+</helmet>
+<div style="width:1440px;height:2280px;box-sizing:border-box;background:#F2F2F4;color:#0E0E12;font-family:'Inter Tight',system-ui,sans-serif;padding:72px 80px;display:flex;flex-direction:column;gap:56px">
+
+<header style="display:flex;justify-content:space-between;align-items:flex-start">
+<div style="display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;align-items:center;gap:12px">
+<svg viewBox="0 0 56 56" width="28" height="28" aria-hidden="true"><defs><linearGradient id="m1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2E1690"/><stop offset="1" stop-color="#8B7CF6"/></linearGradient><linearGradient id="m2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8B7CF6"/><stop offset="1" stop-color="#ECE9FE"/></linearGradient></defs><g transform="rotate(-90 28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><path d="M11 46V16a8 8 0 0 1 14.2-5L38 31" stroke="url(#m1)"/><path d="M44 8v30a8 8 0 0 1-14.2 5L17 23" stroke="url(#m2)" opacity="0.92"/></g></svg>
+<span style="font-size:20px;font-weight:500;letter-spacing:-0.01em">ziad<b style="font-weight:800">elkholy</b></span>
+</div>
+<h1 style="margin:0;font-size:128px;line-height:0.9;font-weight:800;letter-spacing:-0.045em">Ziad<br><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#5B3BE8;letter-spacing:-0.02em">identity.</span></h1>
+<p style="margin:0;font-size:24px;color:#55545E;max-width:640px;line-height:1.35">One visual language for the portfolio, thumbnails and every post.<br><b style="color:#0E0E12">Precise like code. Crafted like editorial.</b></p>
+</div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:12px">
+<span style="display:inline-flex;align-items:center;gap:8px;background:#FFFFFF;border:1px solid #E2E1E8;border-radius:999px;padding:10px 18px;font-family:'JetBrains Mono',monospace;font-size:14px"><span style="width:8px;height:8px;border-radius:50%;background:#5B3BE8"></span>Design System <b>v1.0</b></span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6A75">provisional values · easy to swap</span>
+</div>
+</header>
+
+<section style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px">
+<div style="background:#FFFFFF;border:1px solid #E2E1E8;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:20px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-size:28px;font-weight:800;letter-spacing:-0.02em">Purple · <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#5B3BE8">core</span></h2><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6A75">01 color</span></div>
+<div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;border-radius:12px;background:#F3F1FE;border:1px solid #E2E1E8"></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px">50 #F3F1FE</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;border-radius:12px;background:#E4E0FC"></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px">100 #E4E0FC</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;border-radius:12px;background:#C6BEF9"></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px">200 #C6BEF9</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;border-radius:12px;background:#9C8BF8"></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px">300 #9C8BF8</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;border-radius:12px;background:#7C5CF5"></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px">400 #7C5CF5</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;border-radius:12px;background:#5B3BE8;outline:3px solid #0E0E12;outline-offset:2px"></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px"><b>500 #5B3BE8</b> ★</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;border-radius:12px;background:#4A2CC9"></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px">600 #4A2CC9</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;border-radius:12px;background:#3A1B9E"></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px">700 #3A1B9E</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;border-radius:12px;background:#2E1690"></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px">800 #2E1690</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:72px;border-radius:12px;background:#1C0E5A"></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px">900 #1C0E5A</span></div>
+</div>
+<p style="margin:0;font-size:15px;color:#55545E;line-height:1.5">500 = brand / links / primary buttons on light. 400 = primary on dark. 100–200 = chips &amp; soft fills. 700–900 = logo depth, dark section tints.</p>
+</div>
+
+<div style="display:flex;flex-direction:column;gap:24px">
+<div style="background:#0E0E12;color:#F2F2F4;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-size:28px;font-weight:800;letter-spacing:-0.02em">Ink &amp; Paper</h2><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#A9A8B4">02 surfaces</span></div>
+<div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:56px;border-radius:10px;background:#0E0E12;border:1px solid #2A2933"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">ink #0E0E12</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:56px;border-radius:10px;background:#16151C;border:1px solid #2A2933"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">ink-2 #16151C</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:56px;border-radius:10px;background:#201E29"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">ink-3 #201E29</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:56px;border-radius:10px;background:#F2F2F4"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">paper #F2F2F4</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:56px;border-radius:10px;background:#FFFFFF"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">white #FFFFFF</span></div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="height:56px;border-radius:10px;background:#E2E1E8"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">line #E2E1E8</span></div>
+</div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #E2E1E8;border-radius:24px;padding:28px 32px;display:flex;gap:24px;align-items:center">
+<div style="width:96px;height:96px;border-radius:20px;background:#FF0000;flex:none"></div>
+<div style="width:56px;height:96px;border-radius:14px;background:#FF0000;flex:none"></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin:0;font-size:22px;font-weight:800">Signal red — <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#FF0000">sparingly</span></h3>
+<span style="font-family:'JetBrains Mono',monospace;font-size:12px">red #FF0000 · tint #FFE5E5 · deep #B30000</span>
+<p style="margin:0;font-size:14px;color:#55545E;line-height:1.45">Max one red detail per view: the “Available for work” dot, a certificate seal, a highlighted number. Never for buttons or body text.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px">
+<div style="background:#FFFFFF;border:1px solid #E2E1E8;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-size:28px;font-weight:800;letter-spacing:-0.02em">Typography</h2><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6A75">03 type</span></div>
+<div style="font-size:72px;font-weight:800;letter-spacing:-0.045em;line-height:0.95">Built for <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#5B3BE8;letter-spacing:-0.01em">production.</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;border-top:1px solid #E2E1E8;padding-top:16px">
+<div style="display:flex;justify-content:space-between;gap:12px"><span style="font-weight:800;font-size:18px">Inter Tight 800</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#6B6A75">display · headings · −4.5% tracking</span></div>
+<div style="display:flex;justify-content:space-between;gap:12px"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-size:22px;color:#5B3BE8">Instrument Serif Italic</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#6B6A75">the one “accent word” per headline</span></div>
+<div style="display:flex;justify-content:space-between;gap:12px"><span style="font-size:17px">Inter Tight 400/500</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#6B6A75">body 17/1.55 · UI 15</span></div>
+<div style="display:flex;justify-content:space-between;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:15px">JetBrains Mono</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#6B6A75">code · tags · numbers · labels</span></div>
+<div style="display:flex;justify-content:space-between;gap:12px" dir="rtl"><span style="font-family:'IBM Plex Sans Arabic',sans-serif;font-weight:700;font-size:18px">IBM Plex Sans Arabic — للمحتوى العربي</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#6B6A75" dir="ltr">Arabic posts &amp; captions</span></div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#55545E">
+<span>H1 96</span><span>H2 56</span><span>H3 32</span><span>H4 22</span><span>Body 17</span><span>Label 13</span>
+</div>
+</div>
+
+<div style="background:#FFFFFF;border:1px solid #E2E1E8;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:22px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-size:28px;font-weight:800;letter-spacing:-0.02em">Buttons &amp; chips</h2><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6A75">04 components</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+<button style="height:52px;padding:0 26px;border-radius:999px;border:0;background:#5B3BE8;color:#FFFFFF;font:600 16px 'Inter Tight',sans-serif">View projects</button>
+<button style="height:52px;padding:0 26px;border-radius:999px;border:0;background:#0E0E12;color:#FFFFFF;font:600 16px 'Inter Tight',sans-serif">Download CV</button>
+<button style="height:52px;padding:0 26px;border-radius:999px;border:1.5px solid #0E0E12;background:transparent;color:#0E0E12;font:600 16px 'Inter Tight',sans-serif">Get in touch</button>
+<a href="#" style="font-weight:600;font-size:16px">Read case study →</a>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-family:'JetBrains Mono',monospace;font-size:12px;color:#55545E">
+<span style="display:flex;flex-direction:column;gap:6px;align-items:center"><span style="height:44px;padding:0 22px;border-radius:999px;background:#4A2CC9;color:#FFF;display:flex;align-items:center;font:600 15px 'Inter Tight'">Hover</span>hover −1 shade</span>
+<span style="display:flex;flex-direction:column;gap:6px;align-items:center"><span style="height:44px;padding:0 22px;border-radius:999px;background:#5B3BE8;color:#FFF;display:flex;align-items:center;font:600 15px 'Inter Tight';outline:3px solid #9C8BF8;outline-offset:3px">Focus</span>3px ring 300</span>
+<span style="display:flex;flex-direction:column;gap:6px;align-items:center"><span style="height:44px;padding:0 22px;border-radius:999px;background:#3A1B9E;color:#FFF;display:flex;align-items:center;font:600 15px 'Inter Tight'">Active</span>pressed 700</span>
+<span style="display:flex;flex-direction:column;gap:6px;align-items:center"><span style="height:44px;padding:0 22px;border-radius:999px;background:#E2E1E8;color:#8E8D98;display:flex;align-items:center;font:600 15px 'Inter Tight'">Disabled</span>40% contrast</span>
+<span style="display:flex;flex-direction:column;gap:6px;align-items:center"><span style="height:44px;padding:0 22px;border-radius:999px;background:#5B3BE8;color:#FFF;display:flex;gap:10px;align-items:center;font:600 15px 'Inter Tight'"><span style="width:14px;height:14px;border-radius:50%;border:2px solid #C6BEF9;border-top-color:#FFF"></span>Sending</span>loading</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px">
+<span style="font-family:'JetBrains Mono',monospace;font-size:14px;padding:8px 14px;border-radius:10px;background:#FFFFFF;border:1.5px solid #0E0E12">EF Core</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:14px;padding:8px 14px;border-radius:10px;background:#E4E0FC;color:#2E1690">DI lifetimes</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:14px;padding:8px 14px;border-radius:10px;background:#C6BEF9;color:#1C0E5A">CancellationToken</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:14px;padding:8px 14px;border-radius:10px;background:#5B3BE8;color:#FFFFFF">Native AOT</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:14px;padding:8px 14px;border-radius:10px;background:#0E0E12;color:#FFFFFF"><span style="color:#9C8BF8">$</span> dotnet run</span>
+<span style="display:inline-flex;align-items:center;font-family:'JetBrains Mono',monospace;font-size:13px;padding:8px 14px;border-radius:999px;background:#FFFFFF;border:1px solid #E2E1E8;gap:8px"><span style="width:8px;height:8px;border-radius:50%;background:#FF0000"></span>Available for work</span>
+</div>
+<div style="display:flex;gap:12px;align-items:center">
+<span style="font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:700;width:40px;height:40px;border-radius:12px;background:#5B3BE8;color:#FFF;display:flex;align-items:center;justify-content:center">01</span>
+<span style="font-family:'Instrument Serif',serif;font-style:italic;font-size:48px;color:#7C5CF5;line-height:1">02</span>
+<span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#5B3BE8;font-weight:700">03 <span style="color:#55545E;font-weight:400">step label</span></span>
+<span style="font-size:13px;color:#55545E;margin-left:auto">Number markers — 3 styles</span>
+</div>
+</div>
+</section>
+
+<section style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px">
+<div style="background:#FFFFFF;border:1px solid #E2E1E8;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-size:24px;font-weight:800">Form fields</h2><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6A75">05</span></div>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">Name<input value="Ziad" style="height:48px;border-radius:12px;border:1.5px solid #E2E1E8;padding:0 14px;font:16px 'Inter Tight';background:#FAFAFB"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">Email · focus<input value="client@company.com" style="height:48px;border-radius:12px;border:1.5px solid #5B3BE8;box-shadow:0 0 0 4px #E4E0FC;padding:0 14px;font:16px 'Inter Tight';background:#FFFFFF"></label>
+<label style="display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600">Email · error<input value="client@company" style="height:48px;border-radius:12px;border:1.5px solid #C4314B;padding:0 14px;font:16px 'Inter Tight';background:#FFF6F7"><span style="font-weight:500;color:#B0263F;font-size:13px">Enter a valid email, e.g. name@domain.com</span></label>
+</div>
+<div style="background:#FFFFFF;border:1px solid #E2E1E8;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-size:24px;font-weight:800">Icons</h2><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6A75">06 · 1.75 stroke, round</span></div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px">
+<div style="height:64px;border-radius:14px;border:1.5px solid #0E0E12;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E0E12" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H6a2 2 0 0 0-2 2v4l-2 2 2 2v4a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v4l2 2-2 2v4a2 2 0 0 1-2 2h-2"/></svg></div>
+<div style="height:64px;border-radius:14px;border:1.5px solid #0E0E12;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E0E12" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+<div style="height:64px;border-radius:14px;border:1.5px solid #0E0E12;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E0E12" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div>
+<div style="height:64px;border-radius:14px;border:1.5px solid #0E0E12;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E0E12" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
+<div style="height:64px;border-radius:14px;background:#5B3BE8;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></div>
+<div style="height:64px;border-radius:14px;background:#E4E0FC;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2E1690" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 7l9 6 9-6"/></svg></div>
+<div style="height:64px;border-radius:14px;background:#0E0E12;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l6-6-6-6M12 19h8"/></svg></div>
+<div style="height:64px;border-radius:14px;border:1.5px solid #0E0E12;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0E0E12" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></div>
+</div>
+<p style="margin:0;font-size:14px;color:#55545E;line-height:1.45">Line icons in a rounded tile — outline / brand / soft / ink. Pairs with Lucide in code.</p>
+</div>
+<div style="background:#FFFFFF;border:1px solid #E2E1E8;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-size:24px;font-weight:800">Space &amp; radius</h2><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6A75">07 · 4pt</span></div>
+<div style="display:flex;align-items:flex-end;gap:8px">
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:8px;height:8px;background:#5B3BE8;border-radius:2px"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">8</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:12px;height:12px;background:#5B3BE8;border-radius:2px"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">12</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:16px;height:16px;background:#5B3BE8;border-radius:3px"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">16</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:24px;height:24px;background:#5B3BE8;border-radius:4px"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">24</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:32px;height:32px;background:#5B3BE8;border-radius:5px"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">32</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:48px;height:48px;background:#5B3BE8;border-radius:6px"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">48</span></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:6px"><div style="width:72px;height:72px;background:#5B3BE8;border-radius:8px"></div><span style="font-family:'JetBrains Mono',monospace;font-size:11px">72</span></div>
+</div>
+<div style="display:flex;gap:10px;align-items:flex-end;font-family:'JetBrains Mono',monospace;font-size:11px;color:#55545E">
+<div style="display:flex;flex-direction:column;gap:6px"><div style="width:56px;height:40px;border:1.5px solid #0E0E12;border-radius:10px"></div>10 chip</div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="width:56px;height:40px;border:1.5px solid #0E0E12;border-radius:12px"></div>12 field</div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="width:56px;height:40px;border:1.5px solid #0E0E12;border-radius:20px"></div>24 card</div>
+<div style="display:flex;flex-direction:column;gap:6px"><div style="width:56px;height:40px;border:1.5px solid #0E0E12;border-radius:999px"></div>pill btn</div>
+</div>
+</div>
+</section>
+
+<section style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px">
+<div style="background:#16151C;color:#F2F2F4;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-size:24px;font-weight:800">Image treatment</h2><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#A9A8B4">08</span></div>
+<div style="display:flex;gap:16px">
+<div style="flex:1;border-radius:16px;overflow:hidden;background:#201E29;border:1px solid #2E2C3A">
+<div style="height:28px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#0E0E12"><span style="width:8px;height:8px;border-radius:50%;background:#3A3846"></span><span style="width:8px;height:8px;border-radius:50%;background:#3A3846"></span><span style="width:8px;height:8px;border-radius:50%;background:#3A3846"></span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#A9A8B4;margin-left:8px">alasma-admin.app</span></div>
+<div style="height:170px;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:12px;color:#A9A8B4;background:repeating-linear-gradient(135deg,#201E29 0 12px,#24222E 12px 24px)">[ project screenshot · 16:10 ]</div>
+</div>
+<div style="width:190px;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.45;color:#C9C8D2">
+<span>Screenshots sit in a <b style="color:#FFF">browser frame</b> — never cropped, never darkened.</span>
+<span>Portraits: square, corners framed by the <b style="color:#9C8BF8">two Z shapes</b>.</span>
+<span>No glow, no glass, no fake 3D.</span>
+</div>
+</div>
+</div>
+<div style="background:#FFFFFF;border:1px solid #E2E1E8;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:18px">
+<div style="display:flex;justify-content:space-between;align-items:baseline"><h2 style="margin:0;font-size:24px;font-weight:800">Logo usage</h2><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#6B6A75">09</span></div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
+<div style="height:150px;border-radius:16px;background:#F2F2F4;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 56 56" width="28" height="28" aria-hidden="true"><g transform="rotate(-90 28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><path d="M11 46V16a8 8 0 0 1 14.2-5L38 31" stroke="url(#m1)"/><path d="M44 8v30a8 8 0 0 1-14.2 5L17 23" stroke="url(#m2)" opacity="0.92"/></g></svg></div>
+<div style="height:150px;border-radius:16px;background:#0E0E12;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 56 56" width="28" height="28" aria-hidden="true"><g transform="rotate(-90 28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><path d="M11 46V16a8 8 0 0 1 14.2-5L38 31" stroke="#7C5CF5"/><path d="M44 8v30a8 8 0 0 1-14.2 5L17 23" stroke="#E4E0FC" opacity="0.92"/></g></svg></div>
+<div style="height:150px;border-radius:16px;background:#5B3BE8;display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 56 56" width="28" height="28" aria-hidden="true"><g transform="rotate(-90 28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><path d="M11 46V16a8 8 0 0 1 14.2-5L38 31" stroke="#FFFFFF"/><path d="M44 8v30a8 8 0 0 1-14.2 5L17 23" stroke="#FFFFFF" opacity="0.55"/></g></svg></div>
+</div>
+<p style="margin:0;font-size:14px;color:#55545E;line-height:1.45">Gradient on paper · flat 400/100 on ink · mono white on brand. Default size 28px (24–30). Never larger than 32px in UI or posts.</p>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2280}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

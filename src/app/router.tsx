@@ -1,0 +1,41 @@
+import { Toaster } from "@/components/ui/toaster";
+import { Toaster as Sonner } from "@/components/ui/sonner";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import Index from "@/pages/Home";
+import { ProjectDetail, ProjectsPage } from "@/pages/ProjectPages";
+import { PhasePage } from "@/pages/PhasePages";
+import Header from "@/components/layout/Header";
+
+const queryClient = new QueryClient();
+
+const App = () => (
+  <QueryClientProvider client={queryClient}>
+    <TooltipProvider>
+      <Toaster />
+      <Sonner />
+      <BrowserRouter
+        basename={import.meta.env.BASE_URL}
+        future={{ v7_relativeSplatPath: true, v7_startTransition: true }}
+      >
+        <Header />
+        <Routes>
+          <Route path="/" element={<Index />} />
+          <Route path="/projects" element={<ProjectsPage />} />
+          <Route path="/projects/:slug" element={<ProjectDetail />} />
+          <Route path="/education" element={<PhasePage kind="education" />} />
+          <Route path="/events" element={<PhasePage kind="events" />} />
+          <Route path="/events/:slug" element={<PhasePage kind="event" />} />
+          <Route path="/cv" element={<PhasePage kind="cv" />} />
+          <Route path="/contact" element={<PhasePage kind="contact" />} />
+          <Route path="/links" element={<PhasePage kind="links" />} />
+          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          <Route path="*" element={<PhasePage kind="not-found" />} />
+        </Routes>
+      </BrowserRouter>
+    </TooltipProvider>
+  </QueryClientProvider>
+);
+
+export default App;

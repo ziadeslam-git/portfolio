@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ziad ELkholy — Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<style>.zp{background-image:url(../assets/ziad-portrait.jpg);background-size:cover;background-position:center 22%;background-color:#1A1922}
+body{margin:0}
+a{color:#7C5CF5}a:hover{color:#9C8BF8}
+</style>
+</helmet>
+<div style="background:{{t.bg}};color:{{t.fg}};font-family:'Inter Tight',sans-serif;min-height:100vh">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="h1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#2E1690"/><stop offset="1" stop-color="#8B7CF6"/></linearGradient><linearGradient id="h2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8B7CF6"/><stop offset="1" stop-color="#ECE9FE"/></linearGradient></defs></svg>
+
+<section style="position:relative;height:190vh;min-height:1500px">
+<div style="position:sticky;top:0;height:100vh;min-height:760px;overflow:hidden">
+<div class="zp" style="position:absolute;inset:0" role="img" aria-label="Portrait of Ziad ELkholy"></div>
+<svg viewBox="0 0 56 56" width="28" height="28" style="position:absolute;right:28px;top:96px" aria-hidden="true"><g transform="rotate(-90 28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><path d="M44 8v30a8 8 0 0 1-14.2 5L17 23" stroke="url(#h2)" opacity="0.92"/></g></svg>
+<svg viewBox="0 0 56 56" width="28" height="28" style="position:absolute;left:28px;bottom:28px" aria-hidden="true"><g transform="rotate(-90 28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><path d="M11 46V16a8 8 0 0 1 14.2-5L38 31" stroke="url(#h1)"/></g></svg>
+<span style="position:absolute;right:28px;bottom:32px;font-family:'JetBrains Mono',monospace;font-size:12px;color:{{t.fg2}};display:flex;align-items:center;gap:8px">scroll <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
+<header style="position:absolute;left:0;right:0;top:0;padding:20px 28px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+<a href="#" aria-label="Ziad ELkholy — home" style="display:flex;align-items:center;gap:8px;text-decoration:none;color:{{t.fg}}"><svg viewBox="0 0 56 56" width="28" height="28" aria-hidden="true"><g transform="rotate(-90 28 28)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="11"><path d="M11 46V16a8 8 0 0 1 14.2-5L38 31" stroke="url(#h1)"/><path d="M44 8v30a8 8 0 0 1-14.2 5L17 23" stroke="url(#h2)" opacity="0.92"/></g></svg></a>
+<nav aria-label="Main" style="display:flex;flex-wrap:wrap;align-items:center;gap:2px;background:{{t.glass}};backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid {{t.glassLine}};border-radius:999px;padding:5px">
+<a href="#" style="padding:9px 15px;border-radius:999px;background:{{t.brand}};color:#FFFFFF;text-decoration:none;font-weight:600;font-size:14px">Home</a>
+<a href="Projects.dc.html" style="padding:9px 15px;color:{{t.fg}};text-decoration:none;font-weight:500;font-size:14px">Projects</a>
+<a href="#" style="padding:9px 15px;color:{{t.fg}};text-decoration:none;font-weight:500;font-size:14px">Education</a>
+<a href="#" style="padding:9px 15px;color:{{t.fg}};text-decoration:none;font-weight:500;font-size:14px">Events</a>
+<a href="#" style="padding:9px 15px;color:{{t.fg}};text-decoration:none;font-weight:500;font-size:14px">CV</a>
+<a href="Contact.dc.html" style="padding:9px 15px;color:{{t.fg}};text-decoration:none;font-weight:500;font-size:14px">Contact</a>
+</nav>
+<button onClick="{{toggle}}" aria-label="{{toggleLabel}}" style="width:44px;height:44px;border-radius:50%;border:1px solid {{t.glassLine}};background:{{t.glass}};backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:{{t.fg}};display:flex;align-items:center;justify-content:center;cursor:pointer">
+<sc-if value="{{dark}}" hint-placeholder-val="{{ true }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg></sc-if>
+<sc-if value="{{light}}" hint-placeholder-val="{{ false }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M20 14A8 8 0 1 1 10 4a6 6 0 0 0 10 10z"/></svg></sc-if>
+</button>
+</header>
+</div>
+<div style="position:relative;max-width:1280px;margin:-48vh auto 0;padding:0 32px">
+<div style="background:{{t.glass}};backdrop-filter:blur(28px) saturate(1.2);-webkit-backdrop-filter:blur(28px) saturate(1.2);border:1px solid {{t.glassLine}};border-radius:32px;padding:48px;display:flex;flex-wrap:wrap;gap:40px;align-items:flex-end">
+<div style="flex:1 1 520px;display:flex;flex-direction:column;gap:22px;min-width:0">
+<span style="align-self:flex-start;display:inline-flex;align-items:center;gap:8px;border:1px solid {{t.glassLine}};border-radius:999px;padding:7px 14px;font-family:'JetBrains Mono',monospace;font-size:13px"><span style="width:8px;height:8px;border-radius:50%;background:{{t.gold}}"></span>Available for freelance &amp; full-time</span>
+<h1 style="margin:0;font-size:clamp(52px,7vw,104px);line-height:0.9;font-weight:800;letter-spacing:-0.05em">I build the part<br>you <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:{{t.brandText}};letter-spacing:-0.02em">don't see.</span></h1>
+<p style="margin:0;font-size:18px;line-height:1.55;color:{{t.fg2}};max-width:560px">Ziad ELkholy — .NET backend developer. APIs, data and business logic built with ASP.NET Core &amp; EF Core, so the product on top just works. [Refine copy]</p>
+</div>
+<div style="flex:0 1 340px;display:flex;flex-direction:column;gap:12px">
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:{{t.fg2}}">
+<span style="border-top:1px solid {{t.glassLine}};padding-top:8px">based in<br><b style="color:{{t.fg}};font-size:14px">Egypt</b></span>
+<span style="border-top:1px solid {{t.glassLine}};padding-top:8px">focus<br><b style="color:{{t.fg}};font-size:14px">Backend · APIs</b></span>
+</div>
+<a href="Projects.dc.html" style="height:54px;border-radius:999px;background:{{t.brand}};color:#FFFFFF;text-decoration:none;font-weight:600;font-size:16px;display:flex;align-items:center;justify-content:center">Explore projects →</a>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
+<a href="#" style="height:50px;border-radius:999px;border:1.5px solid {{t.fg}};color:{{t.fg}};text-decoration:none;font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:center">View CV</a>
+<a href="Contact.dc.html" style="height:50px;border-radius:999px;background:{{t.fg}};color:{{t.bg}};text-decoration:none;font-weight:600;font-size:15px;display:flex;align-items:center;justify-content:center">Contact</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:{{t.band}};border-top:1px solid {{t.line}};border-bottom:1px solid {{t.line}}">
+<div style="max-width:1280px;margin:0 auto;padding:88px 32px;display:flex;flex-wrap:wrap;gap:48px">
+<div style="flex:1 1 360px;display:flex;flex-direction:column;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:{{t.brandText}};font-weight:700">01 about</span><h2 style="margin:0;font-size:56px;line-height:0.95;font-weight:800;letter-spacing:-0.04em">Engineer first.<br><span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:{{t.brandText}}">Builder always.</span></h2></div>
+<div style="flex:1 1 520px;display:flex;flex-direction:column;gap:20px;font-size:18px;line-height:1.6;color:{{t.fg2}}">
+<p style="margin:0">Information Systems student and self-taught backend developer from Egypt. I work across client and personal projects, often wearing both the developer and project-manager hat. [Confirm / edit]</p>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px">
+<div style="border:1px solid {{t.line}};background:{{t.surface}};border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-size:36px;color:{{t.brandText}};line-height:1">01</span><b style="color:{{t.fg}};font-size:17px">Think in data</b><span style="font-size:14px;line-height:1.45">Model the domain before the endpoints.</span></div>
+<div style="border:1px solid {{t.line}};background:{{t.surface}};border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-size:36px;color:{{t.brandText}};line-height:1">02</span><b style="color:{{t.fg}};font-size:17px">Never trust input</b><span style="font-size:14px;line-height:1.45">Validation, auth and pricing on the server.</span></div>
+<div style="border:1px solid {{t.line}};background:{{t.surface}};border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-size:36px;color:{{t.brandText}};line-height:1">03</span><b style="color:{{t.fg}};font-size:17px">Ship it clean</b><span style="font-size:14px;line-height:1.45">Readable code, clear handover.</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:96px 32px;display:flex;flex-direction:column;gap:36px">
+<div style="display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:flex-end">
+<div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:{{t.brandText}};font-weight:700">02 featured work</span><h2 style="margin:0;font-size:56px;line-height:0.95;font-weight:800;letter-spacing:-0.04em">Selected <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:{{t.brandText}}">projects.</span></h2></div>
+<a href="Projects.dc.html" style="font-weight:600;font-size:16px;color:{{t.fg}}">All projects →</a>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px">
+<sc-for list="{{projects}}" as="p" hint-placeholder-count="3">
+<a href="CaseStudy.dc.html" style="text-decoration:none;color:{{t.fg}};border:1px solid {{t.line}};background:{{t.surface}};border-radius:24px;overflow:hidden;display:flex;flex-direction:column">
+<div style="height:28px;display:flex;align-items:center;gap:6px;padding:0 14px;background:{{t.chrome}}"><span style="width:8px;height:8px;border-radius:50%;background:{{t.line}}"></span><span style="width:8px;height:8px;border-radius:50%;background:{{t.line}}"></span><span style="width:8px;height:8px;border-radius:50%;background:{{t.line}}"></span></div>
+<div style="aspect-ratio:16/10;background:repeating-linear-gradient(135deg,{{t.ph1}} 0 12px,{{t.ph2}} 12px 24px);display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:13px;color:{{t.fg2}}">[ screenshot ]</div>
+<div style="padding:22px;display:flex;flex-direction:column;gap:10px">
+<span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:{{t.brandText}};font-weight:700">{{p.kind}}</span>
+<b style="font-size:24px;letter-spacing:-0.02em">{{p.name}}</b>
+<span style="font-size:15px;line-height:1.5;color:{{t.fg2}}">{{p.desc}}</span>
+<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:4px"><sc-for list="{{p.tags}}" as="tag" hint-placeholder-count="3"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;padding:6px 10px;border-radius:8px;background:{{t.chip}};color:{{t.chipFg}}">{{tag}}</span></sc-for></div>
+</div>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section style="background:#0E0E12;color:#F2F2F4">
+<div style="max-width:1280px;margin:0 auto;padding:96px 32px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#9C8BF8;font-weight:700">03 skills</span><h2 style="margin:0;font-size:56px;line-height:0.95;font-weight:800;letter-spacing:-0.04em">The stack, <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:#9C8BF8">level by level.</span></h2></div>
+<div style="display:flex;flex-direction:column">
+<sc-for list="{{skills}}" as="s" hint-placeholder-count="4">
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:center;padding:24px 0;border-top:1px dashed #2E2C3A">
+<div style="flex:0 0 280px;display:flex;gap:16px;align-items:baseline"><span style="font-family:'Instrument Serif',serif;font-style:italic;font-size:44px;color:#9C8BF8;line-height:1">{{s.n}}</span><b style="font-size:22px">{{s.title}}</b></div>
+<div style="flex:1 1 400px;display:flex;flex-wrap:wrap;gap:8px"><sc-for list="{{s.items}}" as="i" hint-placeholder-count="4"><span style="font-family:'JetBrains Mono',monospace;font-size:14px;padding:9px 14px;border-radius:10px;background:{{s.bg}};color:{{s.fg}}">{{i}}</span></sc-for></div>
+</div>
+</sc-for>
+</div>
+<span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#A9A8B4">Final list to be confirmed by Ziad · each chip links to a project that proves it</span>
+</div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:96px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px">
+<div style="border:1.5px dashed {{t.line}};border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:12px">
+<span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:{{t.brandText}};font-weight:700">04 testimonials</span>
+<b style="font-size:26px">Words from clients &amp; supervisors</b>
+<span style="font-size:15px;line-height:1.5;color:{{t.fg2}}">Empty state — this block stays hidden on the live site until a real, attributed testimonial is added.</span>
+</div>
+<div style="border:1px solid {{t.line}};background:{{t.surface}};border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px">
+<span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:{{t.brandText}};font-weight:700">05 learning</span>
+<div style="display:flex;gap:14px;align-items:center"><span style="width:44px;height:44px;border-radius:12px;background:{{t.chip}};display:flex;align-items:center;justify-content:center;flex:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{t.chipFg}}" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><div style="display:flex;flex-direction:column"><b style="font-size:18px">B.Sc. Information Systems</b><span style="font-size:14px;color:{{t.fg2}}">[Institute name] · in progress</span></div></div>
+<div style="display:flex;gap:14px;align-items:center"><span style="width:44px;height:44px;border-radius:12px;background:{{t.chip}};display:flex;align-items:center;justify-content:center;flex:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="{{t.chipFg}}" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14l-2 8 5-3 5 3-2-8"/></svg></span><div style="display:flex;flex-direction:column"><b style="font-size:18px">ASP.NET Core / C# course</b><span style="font-size:14px;color:{{t.fg2}}">Erasoft · [date]</span></div></div>
+<a href="#" style="font-weight:600;font-size:15px;color:{{t.fg}}">Education &amp; certificates →</a>
+</div>
+</section>
+
+<section style="max-width:1280px;margin:0 auto;padding:0 32px 96px">
+<div style="background:{{t.brand}};color:#FFFFFF;border-radius:32px;padding:64px 56px;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between;align-items:center">
+<h2 style="margin:0;font-size:clamp(40px,5vw,72px);line-height:0.95;font-weight:800;letter-spacing:-0.045em">Have a system<br>to <span style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400">build?</span></h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a href="Contact.dc.html" style="height:56px;padding:0 30px;border-radius:999px;background:#FFFFFF;color:#2E1690;text-decoration:none;font-weight:700;font-size:16px;display:flex;align-items:center">Start a conversation</a><a href="#" style="height:56px;padding:0 30px;border-radius:999px;border:1.5px solid #FFFFFF;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:16px;display:flex;align-items:center">Download CV</a></div>
+</div>
+</section>
+
+<footer style="border-top:1px solid {{t.line}}">
+<div style="max-width:1280px;margin:0 auto;padding:32px;display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;font-size:14px;color:{{t.fg2}}">
+<span>© 2026 Ziad ELkholy · .NET Backend Developer</span>
+<div style="display:flex;gap:8px">
+<a href="https://linkedin.com/in/ziad-elkholy" aria-label="LinkedIn" style="width:44px;height:44px;border-radius:12px;border:1px solid {{t.line}};display:flex;align-items:center;justify-content:center;color:{{t.fg}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a3 3 0 0 1 6 0v3"/></svg></a>
+<a href="https://github.com/ziadeslam-git" aria-label="GitHub" style="width:44px;height:44px;border-radius:12px;border:1px solid {{t.line}};display:flex;align-items:center;justify-content:center;color:{{t.fg}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4 1.5-4-2-6-2.5M15 22v-3.5a3 3 0 0 0-1-2.5c3 0 6-1.5 6-6a5 5 0 0 0-1.5-3.5 4.5 4.5 0 0 0 0-3.5S17 3 15 4.5a12 12 0 0 0-6 0C7 3 6 3 6 3a4.5 4.5 0 0 0 0 3.5A5 5 0 0 0 4.5 10c0 4.5 3 6 6 6a3 3 0 0 0-1 2.5V22"/></svg></a>
+<a href="#" aria-label="TikTok — link to be added" style="width:44px;height:44px;border-radius:12px;border:1px solid {{t.line}};display:flex;align-items:center;justify-content:center;color:{{t.fg}}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11a4 4 0 1 1-4-4M14 3c0 3 2 5 5 5"/></svg></a>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"startDark":{"editor":"boolean","default":true},"$preview":{"width":1440,"height":3200}}'>
+class Component extends DCLogic {
+constructor(p){ super(p); this.state = { dark: null }; }
+renderVals() {
+const dark = this.state.dark ?? (this.props.startDark ?? true);
+const t = dark ? {
+bg:'#0E0E12', fg:'#F2F2F4', fg2:'#B4B3BE', surface:'#16151C', band:'#121117', line:'#2A2933', brand:'#6E4FF2', brandText:'#9C8BF8', gold:'#FF0000', ph1:'#1E1C27', ph2:'#24222F', chip:'#2A2148', chipFg:'#E4E0FC', chrome:'#0E0E12', glass:'rgba(14,14,18,0.55)', glassLine:'rgba(255,255,255,0.12)'
+} : {
+bg:'#F2F2F4', fg:'#0E0E12', fg2:'#55545E', surface:'#FFFFFF', band:'#FFFFFF', line:'#E2E1E8', brand:'#5B3BE8', brandText:'#5B3BE8', gold:'#FF0000', ph1:'#E9E7F0', ph2:'#EFEDF5', chip:'#E4E0FC', chipFg:'#2E1690', chrome:'#F2F2F4', glass:'rgba(255,255,255,0.55)', glassLine:'rgba(14,14,18,0.10)'
+};
+return {
+t, dark, light: !dark,
+toggleLabel: dark ? 'Switch to light theme' : 'Switch to dark theme',
+toggle: () => this.setState({ dark: !dark }),
+projects: [
+{ kind:'Business system · [client/team?]', name:'AlAsma Admin', desc:'Sales and operations management for a publishing house — books, orders, inventory and reporting.', tags:['ASP.NET Core','EF Core','SQL Server'] },
+{ kind:'E-commerce · personal', name:'Smart Store', desc:'Online store with cart, server-side pricing, stock validation and order flow.', tags:['Web API','JWT','EF Core'] },
+{ kind:'Banking · practice', name:'Bank Management System', desc:'Accounts, transactions and transfers with consistent, transactional operations.', tags:['C#','Transactions','SQL'] }
+],
+skills: [
+{ n:'01', title:'Backend', bg:'#F2F2F4', fg:'#0E0E12', items:['C#','ASP.NET Core','Web API','LINQ','async / await'] },
+{ n:'02', title:'Architecture', bg:'#E4E0FC', fg:'#1C0E5A', items:['Clean Architecture','Repository + UoW','DI','DTOs','SOLID'] },
+{ n:'03', title:'Data', bg:'#C6BEF9', fg:'#1C0E5A', items:['EF Core','SQL Server','Migrations','Indexing'] },
+{ n:'04', title:'Tools & workflow', bg:'#5B3BE8', fg:'#FFFFFF', items:['Git & GitHub','Postman','Swagger / Scalar','JWT Auth'] }
+]
+};
+}
+}
+</script>
+</body>
+</html>

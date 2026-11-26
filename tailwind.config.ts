@@ -1,6 +1,6 @@
 import type { Config } from "tailwindcss";
 import tailwindcssAnimate from "tailwindcss-animate";
-import handoff from "./src/styles/tailwind.handoff.config";
+import handoff from "./design-handoff/tokens/tailwind.config";
 
 export default {
 	darkMode: ["class"],
