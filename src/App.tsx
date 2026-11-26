@@ -5,7 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/NewHome";
 import NotFound from "./pages/NotFound";
-import SmartStoreProject from "./pages/SmartStoreProject";
+import { ProjectDetail, ProjectsPage } from "./pages/ProjectPages";
 
 const queryClient = new QueryClient();
 
@@ -20,7 +20,8 @@ const App = () => (
       >
         <Routes>
           <Route path="/" element={<Index />} />
-          <Route path="/projects/smart-store" element={<SmartStoreProject />} />
+          <Route path="/projects" element={<ProjectsPage />} />
+          <Route path="/projects/:slug" element={<ProjectDetail />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
