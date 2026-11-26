@@ -1,24 +1,32 @@
 import { useEffect } from "react";
-import Hero from "@/components/motion/Hero";
-import { BrowserFrame, Button, Card, Chip, SectionHeading } from "@/components/ui/DesignSystem";
-import { ArrowDown, ArrowRight, Github, Linkedin, Menu, Moon, Sun, X } from "lucide-react";
 import { Link } from "react-router-dom";
-import { skills } from "@/content/skills";
-import { profile } from "@/content/profile";
+import { ArrowDown, ArrowRight, BookOpen, GraduationCap } from "lucide-react";
+import Logo from "@/components/brand/Logo";
+import { BrowserFrame, Button, Card, Chip, IconTile, NumberMarker, Reveal, SectionHeading, StatusPill } from "@/components/ui/DesignSystem";
 import { education } from "@/content/education";
-import { links } from "@/content/links";
-import Contact from "@/components/HomeContact";
-import { projects as projectData } from "@/content/projects";
-import "@/styles/home.css";
+import { profile } from "@/content/profile";
+import { projects } from "@/content/projects";
+import { skills } from "@/content/skills";
+import { testimonials } from "@/content/testimonials";
+import "@/styles/home-phase3.css";
 
 const asset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
-const projects = projectData.filter(project => project.tier === "super").map(project => ({
-  name: project.name, type: project.domain, image: project.image, description: project.summary,
-  tags: project.stack.slice(0, 3), url: `/projects/${project.slug}`,
-}));
-const skillGroups = skills.map(group => [group.name, ...group.skills]);
+const principles = profile.principles;
 
-export default function NewHome() {
+function Hero() {
+  return <section className="home-hero"><div className="home-hero-sticky"><img className="home-hero-portrait" src={asset("images/ziad-portrait.jpg")} alt={profile.name}/><Logo variant="pieceA" className="hero-corner hero-corner-a"/><Logo variant="pieceB" className="hero-corner hero-corner-b"/><span className="hero-scroll">scroll <ArrowDown size={14}/></span></div><div className="home-hero-panel-wrap"><div className="home-hero-panel"><div className="hero-intro"><StatusPill>Available for freelance &amp; full-time</StatusPill><h1>I build the part you <em>don't see.</em></h1><p>{profile.name}. {profile.intro}</p></div><div className="hero-panel-actions"><div className="hero-fact-grid"><span>based in<br/><strong>Egypt</strong></span><span>focus<br/><strong>Backend · APIs</strong></span></div><Button asChild><Link to="/projects">Explore projects <ArrowRight size={18}/></Link></Button><div className="hero-secondary-actions"><Button asChild variant="outline"><Link to="/cv">View CV</Link></Button><Button asChild variant="dark"><Link to="/contact">Contact</Link></Button></div></div></div></div></section>;
+}
+
+export default function Home() {
   useEffect(() => { document.title = `${profile.name} | ${profile.title}`; }, []);
-  return <div className="portfolio-home"><main><Hero/><section id="about" className="home-section split-section"><div><span className="section-label">01 / ABOUT</span><h2>Engineer first.<br/>Builder <em>always.</em></h2></div><div className="about-copy"><p>{profile.about}</p><p>{profile.philosophy}</p><div className="principles"><span>01 <b>Clean code</b></span><span>02 <b>Thoughtful architecture</b></span><span>03 <b>Built to last</b></span></div></div></section><section id="projects" className="home-section"><div className="section-top"><div><SectionHeading label="02 / SELECTED WORK" title="Selected" accent="projects."/></div><p>A selection of systems built across publishing, commerce and healthcare.</p></div><div className="project-grid">{projects.map(project => <article className="home-project" key={project.name}><BrowserFrame><img src={asset(`uploads/${project.image}`)} alt={`${project.name} preview`} loading="lazy"/></BrowserFrame><div className="project-content"><span className="section-label">{project.type}</span><h3>{project.name}</h3><p>{project.description}</p><div className="chips">{project.tags.map(tag => <Chip level="outline" key={tag}>{tag}</Chip>)}</div>{project.url && (project.url.startsWith("/") ? <Link className="text-link" to={project.url}>Explore project <ArrowRight size={16}/></Link> : <a className="text-link" href={project.url} target="_blank" rel="noreferrer">Visit project <ArrowRight size={16}/></a>)}</div></article>)}</div><Link className="text-link" to="/projects">View all projects <ArrowRight size={16}/></Link></section><section id="skills" className="skills-band" data-theme="dark"><div className="home-section"><span className="section-label">03 / CAPABILITIES</span><h2>The stack, <em>layered.</em></h2><div className="skill-list">{skillGroups.map(([name,...skills]) => <div className="skill-row" key={name}><h3>{name}</h3><div className="chips">{skills.map(skill => <Chip level="code" key={skill}>{skill}</Chip>)}</div></div>)}</div></div></section><section id="education" className="home-section split-section"><div><span className="section-label">04 / LEARNING</span><h2>Always <em>learning.</em></h2></div><div className="learning"><Card><span className="section-label">EDUCATION</span><h3>{education[0].institution}</h3><p>{education[0].title}</p></Card><Card><span className="section-label">BACKEND TRACK</span><h3>{education[1].title}</h3><p>{education[1].institution}</p></Card></div></section><section className="cta-band"><div className="home-section"><span className="section-label">LET'S WORK TOGETHER</span><h2>Have a system to <em>build?</em></h2><Button asChild variant="dark"><a href="#contact">Start a conversation <ArrowRight size={18}/></a></Button></div></section><Contact/></main><footer className="home-footer"><a className="brand" href="#home"><img src={asset("brand/logo.svg")} width="28" height="28" alt=""/> {profile.name}</a><span>© {new Date().getFullYear()} {profile.name}</span><div><Link to="/links">All links</Link><a href={links[2].href} aria-label="GitHub"><Github size={20}/></a><a href={links[1].href} aria-label="LinkedIn"><Linkedin size={20}/></a></div></footer></div>;
+  const featured = projects.filter(project => project.tier === "super").slice(0,3);
+  const levels = ["outline", "soft", "mid", "solid"] as const;
+  return <div className="phase3-home"><main><Hero/>
+    <Reveal><section className="p3-section p3-about"><div><SectionHeading label="01 about" title="Engineer first." accent="Builder always."/></div><div><p>{profile.about}</p><p>{profile.philosophy}</p><div className="p3-principles">{principles.map((item,index) => <Card key={item}><NumberMarker variant="serif">{String(index+1).padStart(2,"0")}</NumberMarker><strong>{item}</strong></Card>)}</div></div></section></Reveal>
+    <Reveal><section className="p3-section"><div className="p3-section-head"><SectionHeading label="02 featured work" title="Selected" accent="projects."/><Link className="p3-text-link" to="/projects">All projects <ArrowRight size={17}/></Link></div><div className="p3-projects">{featured.map(project => <article className="p3-project" key={project.slug}><Link to={`/projects/${project.slug}`} aria-label={`View ${project.name}`}><BrowserFrame><img src={asset(`uploads/${project.image}`)} alt={`${project.name} preview`} loading="lazy"/></BrowserFrame></Link><div className="p3-project-body"><span className="p3-label">{project.domain}</span><h3>{project.name}</h3><p>{project.summary}</p><div className="p3-chips">{project.stack.slice(0,3).map(tag => <Chip key={tag}>{tag}</Chip>)}</div><Link to={`/projects/${project.slug}`} className="p3-text-link">Explore project <ArrowRight size={16}/></Link></div></article>)}</div></section></Reveal>
+    <Reveal><section className="p3-skills" data-theme="dark"><div className="p3-section"><SectionHeading label="03 skills" title="The stack," accent="level by level."/><div className="p3-skill-rows">{skills.map((group,index) => <div className="p3-skill-row" key={group.name}><NumberMarker variant="serif">{String(index+1).padStart(2,"0")}</NumberMarker><h3>{group.name === "Tools" ? "Tools & workflow" : group.name}</h3><div className="p3-chips">{group.skills.map(skill => <Chip level={levels[index]} key={skill}>{skill}</Chip>)}</div></div>)}</div><p className="p3-skill-note">[Skills and proficiency to be confirmed]</p></div></section></Reveal>
+    {testimonials.length > 0 && <Reveal><section className="p3-section"><SectionHeading label="04 testimonials" title="Client" accent="feedback."/><div className="p3-testimonials">{testimonials.map(item => <Card key={item.id}><blockquote>{item.quote}</blockquote><p>{item.author}{item.relationship && ` · ${item.relationship}`}</p></Card>)}</div></section></Reveal>}
+    <Reveal><section className="p3-section p3-learning"><SectionHeading label="05 learning" title="Always" accent="learning."/><div className="p3-learning-items">{education.map((item,index) => <div key={item.institution}><IconTile variant="soft">{index === 0 ? <GraduationCap size={23}/> : <BookOpen size={23}/>}</IconTile><div><strong>{item.title}</strong><p>{item.institution}</p></div></div>)}<Link to="/education" className="p3-text-link">Education &amp; certificates <ArrowRight size={17}/></Link></div></section></Reveal>
+    <Reveal><section className="p3-section"><div className="p3-cta"><div><span className="p3-label">LET'S WORK TOGETHER</span><h2>Have a system to <em>build?</em></h2></div><div className="p3-cta-actions"><Button asChild variant="dark"><Link to="/contact">Start a conversation <ArrowRight size={17}/></Link></Button><Button asChild variant="outline"><Link to="/cv">Download CV</Link></Button></div></div></section></Reveal>
+  </main></div>;
 }

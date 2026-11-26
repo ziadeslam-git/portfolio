@@ -7,6 +7,7 @@ import Index from "@/pages/Home";
 import { ProjectDetail, ProjectsPage } from "@/pages/ProjectPages";
 import { PhasePage } from "@/pages/PhasePages";
 import Header from "@/components/layout/Header";
+import Footer from "@/components/layout/Footer";
 import Styleguide from "@/pages/Styleguide";
 
 const queryClient = new QueryClient();
@@ -35,6 +36,7 @@ const App = () => (
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<PhasePage kind="not-found" />} />
         </Routes>
+        <Footer />
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>

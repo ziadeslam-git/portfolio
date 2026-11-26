@@ -18,3 +18,18 @@
 - [x] Contrast check ≥ 4.5:1 both themes
 - [x] Existing pages refactored to use the new components (no duplicated one-off styles)
 - [x] Build + lint clean (0 warnings), commit
+
+# Phase 3
+
+- [x] Header (transparent → glass on scroll) + active link state
+- [x] MobileMenu (full-screen glass, focus trap, Esc)
+- [x] Footer
+- [x] Home: Hero (static final state)
+- [x] Home: About
+- [x] Home: Selected projects (temporary)
+- [x] Home: Skills band
+- [x] Home: Testimonials (conditional)
+- [x] Home: Learning preview
+- [x] Home: CTA band
+- [x] Responsive check 390 / 768 / 1280 / 1440, light + dark
+- [x] Build + lint clean, commit

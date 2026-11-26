@@ -1,5 +1,9 @@
 # Decisions
 
+- Phase 3: the supplied portrait needs a higher vertical focal point on desktop (`center 18%`) to keep the face visible in a full-width cover crop; horizontal centering remains unchanged. The exact center crop obscured the face at 1440px.
+- The hero panel uses a 94% surface mix as its local glass value, keeping text readable against the varied photograph in both themes.
+- The requested availability label is displayed as specified; confirm current availability before publishing. The CV button opens the CV page because no PDF has been supplied.
+
 ## Phase 2 contrast checks
 
 Ratios below use WCAG relative luminance (normal text target 4.5:1). The primary button uses the theme brand token; its hover uses purple-600 because purple-400 with white is below 4.5:1. The error message uses error-text in light and red-soft in dark, both existing tokens. Disabled buttons use fg-2 on line rather than opacity, to retain contrast.

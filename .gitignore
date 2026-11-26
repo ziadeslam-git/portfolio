@@ -16,6 +16,7 @@ dist-ssr
 /projects-preview.png
 /phase1-home.png
 /styleguide-preview.png
+/phase3-*.png
 *.local
 
 # Editor directories and files
