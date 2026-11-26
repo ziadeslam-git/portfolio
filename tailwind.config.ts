@@ -1,5 +1,6 @@
 import type { Config } from "tailwindcss";
 import tailwindcssAnimate from "tailwindcss-animate";
+import handoff from "./src/styles/tailwind.handoff.config";
 
 export default {
 	darkMode: ["class"],
@@ -19,10 +20,13 @@ export default {
 			}
 		},
 		extend: {
+			...handoff.theme?.extend,
 			fontFamily: {
+				...handoff.theme?.extend?.fontFamily,
 				sans: ['Inter', 'system-ui', 'sans-serif'],
 			},
 			colors: {
+				...handoff.theme?.extend?.colors,
 				border: 'hsl(var(--border))',
 				'border-hover': 'hsl(var(--border-hover))',
 				input: 'hsl(var(--input))',
