@@ -13,10 +13,10 @@ const projects = projectData.filter(project => project.tier === "super").map(pro
   tags: project.stack.slice(0, 3), url: `/projects/${project.slug}`,
 }));
 const skillGroups = [
-  ["Backend", "C#", ".NET", "ASP.NET Core", "REST APIs", "MVC"],
+  ["Backend", "C#", ".NET", "ASP.NET Core", "ASP.NET Web API", "REST APIs", "MVC", "JWT Auth", "ASP.NET Identity", "SignalR", "CORS"],
   ["Architecture", "N-Tier", "Repository", "Unit of Work", "SOLID", "Dependency Injection"],
-  ["Data", "SQL Server", "EF Core", "LINQ", "Dapper", "Database Design"],
-  ["Tools", "Git", "GitHub", "Postman", "Visual Studio", "Swagger"],
+  ["Data", "SQL Server", "T-SQL", "EF Core", "LINQ", "ADO.Net", "Dapper", "Database Design"],
+  ["Tools", "Git", "GitHub", "Postman", "Visual Studio", "SSMS", "Swagger", "AutoMapper", "Cursor", "Codex", "Claude", "Claude Code", "ChatGPT", "Notion"],
 ];
 
 function Header() {
@@ -36,7 +36,7 @@ function Hero() {
     return () => { clearTimeout(timer); window.removeEventListener("keydown", finish); window.removeEventListener("pointerdown", finish); window.removeEventListener("wheel", finish); };
   }, [intro, reduce]);
   const animate = intro && !reduce;
-  return <section id="home" className="hero-shell"><div className="hero-photo"><motion.img className="portrait" src={asset("brand/ziad-portrait.jpg")} alt="Ziad ELkholy" initial={animate ? { clipPath: "inset(50% 50% 50% 50%)" } : false} animate={{ clipPath: "inset(0% 0% 0% 0%)" }} transition={{ delay: animate ? .45 : 0, duration: animate ? .75 : 0 }}/><motion.img className="corner corner-a" src={asset("brand/logo-piece-a.svg")} alt="" initial={animate ? {left:"50%",bottom:"50%",x:"-50%",y:"50%"} : false} animate={{left:28,bottom:28,x:0,y:0}} transition={{delay:animate ? .45 : 0,duration:animate ? .75 : 0}}/><motion.img className="corner corner-b" src={asset("brand/logo-piece-b.svg")} alt="" initial={animate ? {right:"50%",top:"50%",x:"50%",y:"-50%"} : false} animate={{right:28,top:100,x:0,y:0}} transition={{delay:animate ? .45 : 0,duration:animate ? .75 : 0}}/><span className="scroll-cue">scroll <ArrowDown size={14}/></span></div><div className="hero-content"><div><span className="eyebrow">.NET BACKEND DEVELOPER</span><h1>I build the part<br/>you <em>don't see.</em></h1><p>Ziad ELkholy. Backend developer building APIs, data and business logic with ASP.NET Core and Entity Framework.</p></div><div className="hero-actions"><div className="hero-facts"><span>BASED IN<br/><b>Egypt</b></span><span>FOCUS<br/><b>Backend & APIs</b></span></div><a className="home-button primary" href="#projects">Explore projects <ArrowRight size={18}/></a><a className="home-button outline" href="#contact">Get in touch <ArrowRight size={18}/></a></div></div></section>;
+  return <section id="home" className="hero-shell"><div className="hero-photo"><motion.img key={animate ? "intro" : "ready"} className="portrait" src={asset("brand/ziad-portrait.jpg")} alt="Ziad ELkholy" initial={animate ? { clipPath: "inset(50% 50% 50% 50%)" } : false} animate={{ clipPath: "inset(0% 0% 0% 0%)" }} transition={{ delay: animate ? .45 : 0, duration: animate ? .75 : 0 }}/><motion.img key={animate ? "intro-a" : "ready-a"} className="corner corner-a" src={asset("brand/logo-piece-a.svg")} alt="" initial={animate ? {left:"50%",bottom:"50%",x:"-50%",y:"50%"} : false} animate={{left:28,bottom:28,x:0,y:0}} transition={{delay:animate ? .45 : 0,duration:animate ? .75 : 0}}/><motion.img key={animate ? "intro-b" : "ready-b"} className="corner corner-b" src={asset("brand/logo-piece-b.svg")} alt="" initial={animate ? {right:"50%",top:"50%",x:"50%",y:"-50%"} : false} animate={{right:28,top:100,x:0,y:0}} transition={{delay:animate ? .45 : 0,duration:animate ? .75 : 0}}/><span className="scroll-cue">scroll <ArrowDown size={14}/></span></div><div className="hero-content"><div><span className="eyebrow">.NET BACKEND DEVELOPER</span><h1>I build the part<br/>you <em>don't see.</em></h1><p>Ziad ELkholy. Backend developer building APIs, data and business logic with ASP.NET Core and Entity Framework.</p></div><div className="hero-actions"><div className="hero-facts"><span>BASED IN<br/><b>Egypt</b></span><span>FOCUS<br/><b>Backend & APIs</b></span></div><a className="home-button primary" href="#projects">Explore projects <ArrowRight size={18}/></a><a className="home-button outline" href="#contact">Get in touch <ArrowRight size={18}/></a></div></div></section>;
 }
 
 export default function NewHome() {
