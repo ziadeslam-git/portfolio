@@ -3,3 +3,23 @@
 @media(max-width:480px){.principles,.learning{grid-template-columns:1fr}.hero-content{padding:22px}.portfolio-home h1{font-size:44px}.portfolio-home h2{font-size:38px}.brand span{display:none}}
 @media(prefers-reduced-motion:reduce){.portfolio-home *, .portfolio-home *::before, .portfolio-home *::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 .hero-photo .portrait{object-position:center 18%}
+.home-project{border:0;border-radius:0;background:transparent;overflow:visible}
+.home-project .browser-frame{padding:0;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.home-project .browser-bar{padding:0 12px;background:var(--surface);height:28px}
+.home-project .browser-bar span{background:var(--fg-2);opacity:.45}
+.home-project .browser-frame img{background:var(--surface);aspect-ratio:16/10;object-fit:contain}
+.home-project .project-content{padding:22px 0}
+.home-project .project-content p{min-height:0}
+.home-project .chips span{background:transparent;border:1px solid var(--line);color:var(--fg-2);border-radius:4px}
+.cta-band{background:var(--surface);color:var(--fg);border-block:1px solid var(--line)}
+.cta-band .section-label,.cta-band h2 em{color:var(--brand-text)}
+.cta-band .home-button.inverse{background:var(--fg);color:var(--bg)}
+.portfolio-home #contact{background:transparent}
+.contact-section{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.contact-section>div>p{color:var(--fg-2);font-size:18px;max-width:420px}
+.contact-links{border-top:1px solid var(--line)}
+.contact-links a{display:flex;align-items:center;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.contact-links a>span{flex:1;min-width:0;overflow-wrap:anywhere;font-weight:600}
+.contact-links small{display:block;color:var(--fg-2);font:12px var(--font-mono);margin-bottom:4px}
+.contact-links .contact-placeholder{font-size:13px;color:var(--fg-2);margin-top:20px}
+@media(max-width:850px){.contact-section{grid-template-columns:1fr;gap:28px}}
