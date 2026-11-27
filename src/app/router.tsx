@@ -4,23 +4,27 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Index from "@/pages/Home";
-import { ProjectDetail } from "@/pages/ProjectPages";
+import CaseStudy from "@/pages/CaseStudy";
 import ProjectsIndex from "@/pages/ProjectsIndex";
 import { PhasePage } from "@/pages/PhasePages";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import Styleguide from "@/pages/Styleguide";
 import CoverTemplate from "@/tools/covers/CoverTemplate";
+import { useEffect } from "react";
+import { applyRouteMeta, getRouteMeta } from "@/content/seo";
 
 const queryClient = new QueryClient();
 
 function AppRoutes() {
-  const tool = useLocation().pathname.startsWith("/tools/cover/");
+  const pathname = useLocation().pathname;
+  const tool = pathname.startsWith("/tools/cover/");
+  useEffect(() => { if (!tool) applyRouteMeta(getRouteMeta(pathname)); }, [pathname, tool]);
   return <>{!tool && <Header />}<Routes>
           <Route path="/tools/cover/:slug" element={<CoverTemplate />} />
           <Route path="/" element={<Index />} />
           <Route path="/projects" element={<ProjectsIndex />} />
-          <Route path="/projects/:slug" element={<ProjectDetail />} />
+          <Route path="/projects/:slug" element={<CaseStudy />} />
           <Route path="/education" element={<PhasePage kind="education" />} />
           <Route path="/events" element={<PhasePage kind="events" />} />
           <Route path="/events/:slug" element={<PhasePage kind="event" />} />

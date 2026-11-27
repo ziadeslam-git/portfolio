@@ -1,5 +1,8 @@
 # Decisions
 
+- Phase 6: unverified role, timeline, problem, solution and beneficiary details are explicit placeholders in project data. Only the genuine AlAsma screenshot appears in the gallery; the other generated covers are illustrations and are not represented as screenshots.
+- Canonical URLs use the existing GitHub Pages address `https://ziadeslam-git.github.io/portfolio`; update `src/content/seo.ts` if the production domain changes. Static HTML contains route metadata and the React application shell, not prerendered page body content.
+
 - Phase 5: `publishing-system.png` is an illustrative graphic rather than a genuine AlAsma screenshot. The genuine screenshot was located in the AlAsma Admin repository at `docs/images/screenshots/02-dashboard.png` and copied to `public/images/source/alasma-admin.png`; the export script fails rather than replacing it with an illustration if it is missing.
 - OG and social exports use the light theme; cover exports have separate light and dark variants. Browser screenshots are captured at device scale 2 and resized to the requested output dimensions.
 

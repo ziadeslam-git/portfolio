@@ -59,3 +59,14 @@
 - [x] Optimized WebP/AVIF, wired into projects.ts, theme-aware
 - [x] README section "Adding a project / regenerating covers"
 - [x] Build + lint clean, commit
+
+# Phase 6
+
+- [x] Case study page, all sections (data-driven, optional fields hidden)
+- [x] Gallery with accessible lightbox
+- [x] Related projects + prev/next navigation
+- [x] Per-route meta (title, description, canonical, OG, Twitter)
+- [x] Build-time prerender of meta for every static route and every /projects/:slug (OG readable without JS)
+- [x] Content filled from projects.ts for all 5 projects
+- [x] Responsive 390 / 768 / 1280 / 1440, light + dark
+- [x] Build + lint clean, commit
