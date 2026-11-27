@@ -161,6 +161,7 @@
 
   body {
     @apply bg-transparent text-foreground font-sans;
+    background-color: var(--bg);
     scroll-behavior: smooth;
   }
 

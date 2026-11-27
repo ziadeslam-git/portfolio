@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { LazyMotion, domAnimation, m, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { Link } from "react-router-dom";
 import { ArrowDown, ArrowRight, BookOpen, GraduationCap } from "lucide-react";
@@ -19,13 +19,23 @@ const principles = profile.principles;
 function Hero() {
   const ref = useRef<HTMLElement>(null);
   const reduced = useReducedMotion();
+  const [cueVisible, setCueVisible] = useState(() => {
+    try { return !!sessionStorage.getItem("intro-seen") || matchMedia("(prefers-reduced-motion: reduce)").matches; } catch { return true; }
+  });
+  useEffect(() => {
+    if (cueVisible) return;
+    const show = () => setCueVisible(true);
+    const timer = window.setTimeout(show, 1400);
+    window.addEventListener("intro-finished", show);
+    return () => { window.clearTimeout(timer); window.removeEventListener("intro-finished", show); };
+  }, [cueVisible]);
   const { scrollYProgress } = useScroll({target:ref,offset:["start start","end start"]});
   const y = useTransform(scrollYProgress,[0,.35],[40,0]);
   const opacity = useTransform(scrollYProgress,[0,.35],[.85,1]);
   const blur = useTransform(scrollYProgress,[0,.35],["blur(0px)","blur(28px)"]);
   const scale = useTransform(scrollYProgress,[0,1],[1,1.04]);
-  const cue = useTransform(scrollYProgress,[.1,.2],[1,0]);
-  return <LazyMotion features={domAnimation}><section ref={ref} className="home-hero"><div className="home-hero-sticky"><m.img style={reduced ? undefined : {scale}} className="home-hero-portrait" src={asset("images/ziad-portrait.jpg")} alt={profile.name}/><Logo variant="pieceA" className="hero-corner hero-corner-a"/><Logo variant="pieceB" className="hero-corner hero-corner-b"/><m.span style={reduced ? undefined : {opacity:cue}} className="hero-scroll">scroll <ArrowDown size={14}/></m.span></div><div className="home-hero-panel-wrap"><m.div style={reduced ? undefined : {y,opacity,backdropFilter:blur}} className="home-hero-panel"><div className="hero-intro"><StatusPill>Available for freelance &amp; full-time</StatusPill><h1>I build the part you <em>don't see.</em></h1><p>{profile.name}. {profile.intro}</p></div><div className="hero-panel-actions"><div className="hero-fact-grid"><span>based in<br/><strong>Egypt</strong></span><span>focus<br/><strong>Backend · APIs</strong></span></div><Button asChild><Link to="/projects">Explore projects <ArrowRight size={18}/></Link></Button><div className="hero-secondary-actions"><Button asChild variant="outline"><Link to="/cv">View CV</Link></Button><Button asChild variant="dark"><Link to="/contact">Contact</Link></Button></div></div></m.div></div></section></LazyMotion>;
+  const cue = useTransform(scrollYProgress,[.1,.15],[1,0]);
+return <LazyMotion features={domAnimation}><section ref={ref} className="home-hero"><div className="home-hero-sticky"><m.img style={reduced ? undefined : {scale}} className="home-hero-portrait" src={asset("images/ziad-portrait.jpg")} alt={profile.name}/><Logo variant="pieceA" className="hero-corner hero-corner-a"/><Logo variant="pieceB" className="hero-corner hero-corner-b"/><m.span style={reduced ? undefined : {opacity:cue}} className="hero-scroll"><m.span initial={false} animate={{opacity: cueVisible ? 1 : 0, y: reduced || !cueVisible ? 0 : [0,4,0]}} transition={{opacity:{duration: reduced ? 0 : .2}, y:{duration:1.6,repeat:Infinity,ease:"easeInOut"}}}>scroll <ArrowDown size={14}/></m.span></m.span></div><div className="home-hero-panel-wrap"><m.div style={reduced ? undefined : {y,opacity,backdropFilter:blur}} className="home-hero-panel"><div className="hero-intro"><StatusPill>Available for freelance &amp; full-time</StatusPill><h1>I build the part you <em>don't see.</em></h1><p>{profile.name}. {profile.intro}</p></div><div className="hero-panel-actions"><div className="hero-fact-grid"><span>based in<br/><strong>Egypt</strong></span><span>focus<br/><strong>Backend · APIs</strong></span></div><Button asChild><Link to="/projects">Explore projects <ArrowRight size={18}/></Link></Button><div className="hero-secondary-actions"><Button asChild variant="outline"><Link to="/cv">View CV</Link></Button><Button asChild variant="dark"><Link to="/contact">Contact</Link></Button></div></div></m.div></div></section></LazyMotion>;
 }
 
 export default function Home() {

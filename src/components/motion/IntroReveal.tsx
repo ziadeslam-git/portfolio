@@ -64,7 +64,7 @@ export function IntroReveal() {
     animate(hero,[{clipPath:"inset(50% 50% 50% 50% round 8px)"},{clipPath:"inset(0% round 0px)"}],{delay:450*ratio,duration:750*ratio,easing:ease});
     animate(el,[{backgroundColor:"var(--ink)"},{backgroundColor:"transparent"}],{delay:450*ratio,duration:750*ratio,easing:ease});
     if (header) animate(header,[{opacity:0,transform:"translateY(-8px)"},{opacity:1,transform:"translateY(0)"}],{delay:1100*ratio,duration:300*ratio,easing:ease});
-    const finish = () => { try { sessionStorage.setItem("intro-seen","1"); } catch { /* Storage is optional. */ } setVisible(false); };
+    const finish = () => { try { sessionStorage.setItem("intro-seen","1"); } catch { /* Storage is optional. */ } window.dispatchEvent(new Event("intro-finished")); setVisible(false); };
     const timer = window.setTimeout(finish,duration*1000);
     for (const event of ["click","keydown","wheel","touchstart"]) window.addEventListener(event,finish,{once:true,passive:true});
     return () => { clearTimeout(timer); window.removeEventListener("resize",resize); animations.forEach(animation => animation.cancel()); a.style.opacity = oldA; b.style.opacity = oldB; document.body.style.overflow = oldOverflow; for (const event of ["click","keydown","wheel","touchstart"]) window.removeEventListener(event,finish); };
