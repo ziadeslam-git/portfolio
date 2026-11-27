@@ -18,3 +18,6 @@
 .ds-button-primary{background:var(--brand)}
 .ds-button-primary:hover{background:var(--purple-600)}
 .ds-button-primary:active{background:var(--purple-700)}
+.ds-browser-bar>span:nth-child(1){background:#ff5f57}
+.ds-browser-bar>span:nth-child(2){background:#febc2e}
+.ds-browser-bar>span:nth-child(3){background:#28c840}

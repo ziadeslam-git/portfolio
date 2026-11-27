@@ -82,3 +82,16 @@
 - [x] Content filled from projects.ts for all 5 projects
 - [x] Responsive 390 / 768 / 1280 / 1440, light + dark
 - [x] Build + lint clean, commit
+
+# Phase 8
+
+- [ ] IntroReveal (camera-shutter logo → portrait), once per session, skippable
+- [ ] Hero scroll: glass panel rise + blur, photo scale
+- [ ] Header fade-in after intro
+- [ ] Page transitions (shutter close/open)
+- [ ] Section reveals (Reveal everywhere below the fold)
+- [ ] Micro-interactions (buttons, rows, cards)
+- [ ] Mobile 1.1s variant
+- [ ] prefers-reduced-motion: everything disabled → final state
+- [ ] Performance check (transform/opacity/clip-path/filter only, no layout thrash)
+- [ ] Build + lint clean, commit

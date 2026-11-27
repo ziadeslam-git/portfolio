@@ -1,0 +1,18 @@
+export const motionTokens = {
+  ease: [0.7, 0, 0.2, 1] as const,
+  intro: 1.6,
+  introMobile: 1.1,
+  logoFade: 0.3,
+  splitStart: 0.45,
+  splitEnd: 1.2,
+  headerStart: 1.1,
+  headerEnd: 1.4,
+  cueStart: 1.4,
+  cueBob: 1.6,
+  routeClose: 0.25,
+  routeOpen: 0.35,
+  reveal: 0.5,
+  stagger: 0.06,
+  press: 0.12,
+  cardHover: 0.16,
+};

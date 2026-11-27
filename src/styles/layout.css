@@ -5,3 +5,6 @@
 .layout-footer{background:var(--bg);color:var(--fg);border-top:1px solid var(--line)}.layout-footer-inner{max-width:1280px;margin:auto;padding:30px 32px;display:flex;align-items:center;gap:20px;font:14px var(--font-sans)}.layout-footer-links{display:flex;align-items:center;gap:8px;margin-left:auto}.layout-footer-links>a:not(.all-links){width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:12px;color:var(--fg)}.layout-footer-links .all-links{color:var(--brand-text);font-weight:600;margin-left:8px;text-decoration:none}
 @media(max-width:767px){.layout-header{height:72px;padding:0 16px}.layout-header.is-inner{margin-bottom:-72px}.layout-nav{display:none}.layout-menu-trigger{display:grid}.layout-footer-inner{padding:24px 20px;flex-wrap:wrap}.layout-footer-links{width:100%;margin:0}}
 @media(prefers-reduced-motion:reduce){.mobile-menu nav a{animation:none}.layout-header{transition:none}}
+.layout-header.is-inner,.layout-header.is-scrolled{background:transparent;backdrop-filter:none;border-color:transparent;pointer-events:none}
+.layout-header.is-inner>*,.layout-header.is-scrolled>*{pointer-events:auto}
+.layout-nav,.layout-actions button{box-shadow:0 4px 16px rgba(0,0,0,.2)}
