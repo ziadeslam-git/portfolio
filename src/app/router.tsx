@@ -14,14 +14,16 @@ import Styleguide from "@/pages/Styleguide";
 import CoverTemplate from "@/tools/covers/CoverTemplate";
 import { useEffect } from "react";
 import { applyRouteMeta, getRouteMeta } from "@/content/seo";
+import { PageTransition } from "@/components/motion/PageTransition";
 
 const queryClient = new QueryClient();
 
 function AppRoutes() {
-  const pathname = useLocation().pathname;
+  const location = useLocation();
+  const pathname = location.pathname;
   const tool = pathname.startsWith("/tools/cover/");
   useEffect(() => { if (!tool) applyRouteMeta(getRouteMeta(pathname)); }, [pathname, tool]);
-  return <>{!tool && <Header />}<Suspense fallback={null}><Routes>
+  return <>{!tool && <Header />}<PageTransition><Suspense fallback={null}><Routes location={location}>
           <Route path="/tools/cover/:slug" element={<CoverTemplate />} />
           <Route path="/" element={<Index />} />
           <Route path="/projects" element={<ProjectsIndex />} />
@@ -34,7 +36,7 @@ function AppRoutes() {
           <Route path="/links" element={<PhasePage kind="links" />} />
           <Route path="/styleguide" element={<Styleguide />} />
           <Route path="*" element={<PhasePage kind="not-found" />} />
-        </Routes></Suspense>{!tool && <Footer />}</>;
+        </Routes></Suspense></PageTransition>{!tool && <Footer />}</>;
 }
 const App = () => (
   <QueryClientProvider client={queryClient}>

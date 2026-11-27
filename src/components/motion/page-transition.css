@@ -1,0 +1,4 @@
+.route-transition{position:fixed;inset:0;z-index:200;pointer-events:none}
+.route-shutter{position:absolute;inset:0;background:var(--ink)}
+.route-piece{position:absolute;top:50%;left:50%;width:28px;height:28px}
+.route-announcement{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
