@@ -51,3 +51,6 @@ Color swatches and the status dot are non-text indicators; the status has a text
 - Events are empty until real event details and photos are provided. Event routes are prerendered automatically when entries are added.
 - No CV PDF exists in public assets, so its controls remain disabled. Set `cvPdf` in `src/content/phase7.ts` when the real file is available.
 - Contact submission is explicitly a demo, not delivery. Phase 9 must replace the mock with a server-side integration.
+# Phase 8.1 Intro Handoff
+
+- Checked the intro visually at 1440px and 390px in light and dark, including the portrait reveal and the two pieces moving toward the hero corners. The static pieces are hidden during flight and the flying pieces are removed at completion.
