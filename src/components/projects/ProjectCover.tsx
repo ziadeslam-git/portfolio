@@ -8,5 +8,6 @@ export function ProjectCover({ project, priority = false }: { project: Project; 
   const source = project.cover[theme];
   const [failed, setFailed] = useState<string | null>(null);
   if (!source || failed === source) return <Placeholder>[ cover coming in phase 5 ]</Placeholder>;
-  return <img src={`${import.meta.env.BASE_URL}uploads/${source}`} alt={`${project.name} cover`} width="960" height="600" loading={priority ? "eager" : "lazy"} onError={() => setFailed(source)}/>;
+  const url = `${import.meta.env.BASE_URL}${source}`;
+  return <picture><source type="image/avif" srcSet={url.replace(/\.webp$/, ".avif")}/><img src={url} alt={`${project.name} cover`} width="1600" height="1000" loading={priority ? "eager" : "lazy"} onError={() => setFailed(source)}/></picture>;
 }

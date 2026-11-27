@@ -1,5 +1,8 @@
 # Decisions
 
+- Phase 5: `publishing-system.png` is an illustrative graphic rather than a genuine AlAsma screenshot. The genuine screenshot was located in the AlAsma Admin repository at `docs/images/screenshots/02-dashboard.png` and copied to `public/images/source/alasma-admin.png`; the export script fails rather than replacing it with an illustration if it is missing.
+- OG and social exports use the light theme; cover exports have separate light and dark variants. Browser screenshots are captured at device scale 2 and resized to the requested output dimensions.
+
 - Phase 4: unknown project years and types remain visible placeholders; Smart Store is identified as a graduation project by existing content. Existing project preview images are reused for both themes pending verified theme-specific covers.
 
 - Phase 3: the supplied portrait needs a higher vertical focal point on desktop (`center 18%`) to keep the face visible in a full-width cover crop; horizontal centering remains unchanged. The exact center crop obscured the face at 1440px.

@@ -9,6 +9,9 @@
         try { saved = localStorage.getItem('portfolio-theme'); } catch (_) {}
         document.documentElement.dataset.theme = saved === 'light' || saved === 'dark'
           ? saved : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (/\/tools\/cover\//.test(location.pathname)) {
+          var robots = document.createElement('meta'); robots.id = 'cover-route-robots'; robots.name = 'robots'; robots.content = 'noindex,nofollow'; document.head.appendChild(robots);
+        }
       })();
     </script>
     <title>Ziad ELkholy</title>

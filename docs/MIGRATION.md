@@ -14,14 +14,14 @@
 | `legacy\pages\SmartStoreProject.tsx` | yes | review | no | Preserved legacy content and components for verification. |
 | `legacy\pages\NotFound.tsx` | yes | review | no | Preserved legacy content and components for verification. |
 | `legacy\pages\Index.tsx` | yes | review | no | Preserved legacy content and components for verification. |
-| `public\uploads\smart-store-preview.png` | yes | review | no | Existing portfolio image retained. |
-| `public\uploads\publishing-system.png` | yes | review | no | Existing portfolio image retained. |
+| `public\uploads\smart-store-preview.png` | no | yes | yes | Replaced by the Phase 5 branded cover exports. |
+| `public\uploads\publishing-system.png` | no | yes | yes | Replaced by the Phase 5 branded cover exports. |
 | `public\uploads\profile-new.png` | yes | review | no | Existing portfolio image retained. |
 | `public\uploads\IMG-20260110-WA0020.jpg` | yes | review | no | Existing portfolio image retained. |
 | `public\uploads\hero-portrait.png` | yes | review | no | Existing portfolio image retained. |
-| `public\uploads\clinic-system.png` | yes | review | no | Existing portfolio image retained. |
-| `public\uploads\cinema-system.png` | yes | review | no | Existing portfolio image retained. |
-| `public\uploads\bank-system.png` | yes | review | no | Existing portfolio image retained. |
+| `public\uploads\clinic-system.png` | no | yes | yes | Replaced by the Phase 5 branded cover exports. |
+| `public\uploads\cinema-system.png` | no | yes | yes | Replaced by the Phase 5 branded cover exports. |
+| `public\uploads\bank-system.png` | no | yes | yes | Replaced by the Phase 5 branded cover exports. |
 | `public\uploads\1af38daa-53c3-4e23-81e6-e7c043a22881.png` | yes | review | no | Existing portfolio image retained. |
 | `public\robots.txt` | yes | review | no | Retained for current application or staged migration. |
 | `public\placeholder.svg` | yes | review | no | Retained for current application or staged migration. |

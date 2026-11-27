@@ -48,3 +48,14 @@
 - [x] Reduced motion fallbacks for everything
 - [x] Responsive 390 / 768 / 1280 / 1440, light + dark
 - [x] Build + lint clean, commit
+
+# Phase 5
+
+- [x] Cover template route /tools/cover/:slug (hidden, not in nav, noindex)
+- [x] Domain UI mocks for each project
+- [x] AlAsma Admin uses its REAL screenshot inside the template
+- [x] Playwright export script `npm run covers`
+- [x] Exports: cover light + dark (1600×1000), OG (1200×630), social (1080×1350) per project
+- [x] Optimized WebP/AVIF, wired into projects.ts, theme-aware
+- [x] README section "Adding a project / regenerating covers"
+- [x] Build + lint clean, commit

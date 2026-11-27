@@ -14,6 +14,7 @@
 .portfolio-home a.ds-button-primary{color:var(--white)}
 .portfolio-home a.ds-button-dark{color:var(--bg)}
 .portfolio-home a.ds-button-outline{color:var(--fg)}
+.ds-browser-media picture{display:block;width:100%;height:100%}
 .ds-button-primary{background:var(--brand)}
 .ds-button-primary:hover{background:var(--purple-600)}
 .ds-button-primary:active{background:var(--purple-700)}
