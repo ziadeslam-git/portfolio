@@ -21,3 +21,10 @@
 .ds-browser-bar>span:nth-child(1){background:#ff5f57}
 .ds-browser-bar>span:nth-child(2){background:#febc2e}
 .ds-browser-bar>span:nth-child(3){background:#28c840}
+.ds-button{transition:background-color 160ms,border-color 160ms,color 160ms,transform 120ms}
+.ds-button:active:not(:disabled){transform:scale(.98)}
+.ds-card,.archive-grid-item,.learning-card,.event-feature,.links-row{transition:border-color 160ms}
+.ds-card:hover,.ds-card:focus-within,.archive-grid-item:hover,.archive-grid-item:focus-within,.learning-card:hover,.learning-card:focus-within,.event-feature:hover,.event-feature:focus-within,.links-row:hover,.links-row:focus-visible{border-color:var(--brand-text)}
+a svg.lucide-arrow-right{transition:transform 160ms}
+a:hover svg.lucide-arrow-right,a:focus-visible svg.lucide-arrow-right{transform:translateX(4px)}
+@media(prefers-reduced-motion:reduce){.ds-button:active:not(:disabled),a:hover svg.lucide-arrow-right,a:focus-visible svg.lucide-arrow-right{transform:none}}

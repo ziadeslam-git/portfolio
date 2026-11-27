@@ -2,7 +2,6 @@ import { useId } from "react";
 import type { ButtonHTMLAttributes, HTMLAttributes, InputHTMLAttributes, ReactNode, TextareaHTMLAttributes } from "react";
 import { Slot } from "@radix-ui/react-slot";
 import { LoaderCircle } from "lucide-react";
-import { motion, useReducedMotion } from "framer-motion";
 import "@/styles/design-system.css";
 
 type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & { variant?: "primary" | "dark" | "outline"; size?: "md" | "lg"; asChild?: boolean; loading?: boolean; loadingLabel?: string };
@@ -21,4 +20,4 @@ export function Textarea({ label, hint, error, id, ...props }: FieldCommon & Tex
 export function IconTile({ variant = "outline", children }: { variant?: "outline" | "brand" | "soft" | "ink"; children: ReactNode }) { return <span className={`ds-icon-tile ds-icon-${variant}`}>{children}</span>; }
 export function Placeholder({ children = "[placeholder]" }: { children?: ReactNode }) { return <div className="ds-placeholder">{children}</div>; }
 export function SectionHeading({ label, title, accent }: { label: string; title: string; accent: string }) { return <div className="ds-heading"><span>{label}</span><h2>{title} <em>{accent}</em></h2></div>; }
-export function Reveal({ children, className }: { children: ReactNode; className?: string }) { const reduce = useReducedMotion(); return <motion.div className={className} initial={reduce ? false : {opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{duration:reduce ? 0 : .5}}>{children}</motion.div>; }
+export function Reveal({ children, className }: { children: ReactNode; className?: string }) { return <div className={className}>{children}</div>; }

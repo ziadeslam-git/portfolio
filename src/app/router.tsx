@@ -15,6 +15,7 @@ import CoverTemplate from "@/tools/covers/CoverTemplate";
 import { useEffect } from "react";
 import { applyRouteMeta, getRouteMeta } from "@/content/seo";
 import { PageTransition } from "@/components/motion/PageTransition";
+import { SectionReveals } from "@/components/motion/SectionReveals";
 
 const queryClient = new QueryClient();
 
@@ -23,7 +24,7 @@ function AppRoutes() {
   const pathname = location.pathname;
   const tool = pathname.startsWith("/tools/cover/");
   useEffect(() => { if (!tool) applyRouteMeta(getRouteMeta(pathname)); }, [pathname, tool]);
-  return <>{!tool && <Header />}<PageTransition><Suspense fallback={null}><Routes location={location}>
+  return <>{!tool && <Header />}{!tool && <SectionReveals/>}<PageTransition><Suspense fallback={null}><Routes location={location}>
           <Route path="/tools/cover/:slug" element={<CoverTemplate />} />
           <Route path="/" element={<Index />} />
           <Route path="/projects" element={<ProjectsIndex />} />
