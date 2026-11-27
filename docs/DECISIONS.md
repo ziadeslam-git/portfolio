@@ -45,3 +45,9 @@ Color swatches and the status dot are non-text indicators; the status has a text
 - Existing email and social links are retained provisionally because the owner said they need updating but has not supplied replacements.
 - The current phase covers the existing homepage implementation, not the separate page transitions, scroll-linked hero panel, lighthouse targets, or configured contact endpoint from the full handoff; those remain outstanding.
 - Lint exits successfully with seven existing Fast Refresh warnings in legacy UI components; they are outside the homepage changes.
+# Phase 7
+
+- The existing profile identifies HICMIS, so it is retained; study years and progress remain placeholders until dates are confirmed. The progress bar is computed only when all years are supplied.
+- Events are empty until real event details and photos are provided. Event routes are prerendered automatically when entries are added.
+- No CV PDF exists in public assets, so its controls remain disabled. Set `cvPdf` in `src/content/phase7.ts` when the real file is available.
+- Contact submission is explicitly a demo, not delivery. Phase 9 must replace the mock with a server-side integration.

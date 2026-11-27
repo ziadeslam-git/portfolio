@@ -1,4 +1,5 @@
 import { projects } from "./projects";
+import { events } from "./events";
 
 export const siteUrl = "https://ziadeslam-git.github.io/portfolio";
 export interface RouteMeta { title: string; description: string; path: string; image: string }
@@ -15,7 +16,8 @@ export const staticPaths = Object.keys(defaults);
 export function getRouteMeta(pathname: string): RouteMeta {
   const path = pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
   const project = path.startsWith("/projects/") ? projects.find(item => path === `/projects/${item.slug}`) : undefined;
-  const base = project ? {title:`${project.name} | Ziad ELkholy`,description:project.summary} : defaults[path] ?? {title:"Ziad ELkholy | Portfolio",description:"Portfolio of Ziad ELkholy, .NET backend developer."};
+  const event = path.startsWith("/events/") ? events.find(item => path === `/events/${item.slug}`) : undefined;
+  const base = project ? {title:`${project.name} | Ziad ELkholy`,description:project.summary} : event ? {title:`${event.name} | Ziad ELkholy`,description:event.description ?? "An event attended by Ziad ELkholy."} : defaults[path] ?? {title:"Ziad ELkholy | Portfolio",description:"Portfolio of Ziad ELkholy, .NET backend developer."};
   return { ...base, path, image: `${siteUrl}/${project?.og ?? "images/projects/smart-store/og.png"}` };
 }
 export function applyRouteMeta(meta: RouteMeta) {

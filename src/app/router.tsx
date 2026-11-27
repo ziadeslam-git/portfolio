@@ -6,7 +6,8 @@ import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Index from "@/pages/Home";
 import CaseStudy from "@/pages/CaseStudy";
 import ProjectsIndex from "@/pages/ProjectsIndex";
-import { PhasePage } from "@/pages/PhasePages";
+import { lazy, Suspense } from "react";
+const PhasePage = lazy(() => import("@/pages/PhasePages").then(module => ({ default: module.PhasePage })));
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import Styleguide from "@/pages/Styleguide";
@@ -20,7 +21,7 @@ function AppRoutes() {
   const pathname = useLocation().pathname;
   const tool = pathname.startsWith("/tools/cover/");
   useEffect(() => { if (!tool) applyRouteMeta(getRouteMeta(pathname)); }, [pathname, tool]);
-  return <>{!tool && <Header />}<Routes>
+  return <>{!tool && <Header />}<Suspense fallback={null}><Routes>
           <Route path="/tools/cover/:slug" element={<CoverTemplate />} />
           <Route path="/" element={<Index />} />
           <Route path="/projects" element={<ProjectsIndex />} />
@@ -33,7 +34,7 @@ function AppRoutes() {
           <Route path="/links" element={<PhasePage kind="links" />} />
           <Route path="/styleguide" element={<Styleguide />} />
           <Route path="*" element={<PhasePage kind="not-found" />} />
-        </Routes>{!tool && <Footer />}</>;
+        </Routes></Suspense>{!tool && <Footer />}</>;
 }
 const App = () => (
   <QueryClientProvider client={queryClient}>

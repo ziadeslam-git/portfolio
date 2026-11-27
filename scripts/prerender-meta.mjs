@@ -7,8 +7,9 @@ const server = await createServer({ server: { middlewareMode: true }, appType: "
 try {
   const { getRouteMeta, siteUrl, staticPaths } = await server.ssrLoadModule("/src/content/seo.ts");
   const { projects } = await server.ssrLoadModule("/src/content/projects.ts");
+  const { events } = await server.ssrLoadModule("/src/content/events.ts");
   const source = await readFile("dist/index.html", "utf8");
-  const routes = [...staticPaths, ...projects.map(project => `/projects/${project.slug}`)];
+  const routes = [...staticPaths, ...projects.map(project => `/projects/${project.slug}`), ...events.map(event => `/events/${event.slug}`)];
   for (const route of routes) {
     const meta = getRouteMeta(route);
     const canonical = `${siteUrl}${route === "/" ? "/" : route}`;

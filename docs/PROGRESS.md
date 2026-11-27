@@ -34,6 +34,18 @@
 - [x] Responsive check 390 / 768 / 1280 / 1440, light + dark
 - [x] Build + lint clean, commit
 
+# Phase 7
+
+- [x] /education
+- [x] /events + /events/:slug
+- [x] /cv (HTML + PDF)
+- [x] /contact UI with all states (mock submit)
+- [x] /links
+- [x] 404
+- [x] Meta + prerender for every new route (incl. each /events/:slug)
+- [x] Responsive 390 / 768 / 1280 / 1440, light + dark (match design-reference/Mobile-Pages.dc.html on mobile)
+- [x] Build + lint clean, commit
+
 # Phase 4
 
 - [x] Data: projects.ts has tier, number, year, type, domain, cover (light/dark), stack for every project
